@@ -51,7 +51,8 @@ func _add_enemy(id: String) -> Dictionary:
 	for u in units:
 		if u.id == id:
 			n += 1
-	var u := {"id": id, "name": e.name + ("" if n == 1 else " " + "ABCDEFGH"[n - 1]), "side": 1, "hp": int(e.hp), "max": int(e.hp), "def": int(e.def), "hit": int(e.hit) - (2 if story else 0), "damage": int(e.damage),
+	var hp := int(e.hp) if story else int(e.hp * 1.15)
+	var u := {"id": id, "name": e.name + ("" if n == 1 else " " + "ABCDEFGH"[n - 1]), "side": 1, "hp": hp, "max": hp, "def": int(e.def), "hit": int(e.hit) + (-2 if story else 1), "damage": int(e.damage) + (0 if story else 2),
 		"speed": int(e.speed), "skills": e.skills.duplicate(), "row": e.row, "shield": int(e.shield), "shield_max": int(e.shield), "weak": e.weak.duplicate(), "rig": e.rig, "boss": e.get("boss", false), "phase": e.get("phase", {})}
 	_add(u)
 	return u

@@ -150,6 +150,10 @@ func _set_hold() -> void:
 	for i in 9:
 		Kit.add(self, Kit.box(0.35, 9, 0.5), Kit.mat(Color("333d50")), Vector3(-12 + i * 3, 4.4, -7.1))
 		if i % 2: Kit.add(self, Kit.box(1.6, 0.12, 0.1), Kit.glow(Color("ffd9a0"), 1.6), Vector3(-10.5 + i * 3, 5.2, -7.1))
+	for x in [-12.5, 12.5]:
+		Kit.add(self, Kit.box(0.5, 9, 24), wall, Vector3(x, 4.4, 1))
+		for i in 6: Kit.add(self, Kit.box(0.4, 9, 0.35), Kit.mat(Color("333d50")), Vector3(x * 0.97, 4.4, -5.5 + i * 3))
+		for i in 3: put("crate", x * 0.86, -1.5 + i * 2.6, 1.5, i * 17.0)
 	for y in [2.6, 3.0]:
 		Kit.add(self, Kit.tube(0.12, 0.12, 28), Kit.mat(Color("a85a3a") if y < 2.8 else Color("4a7a8a")), Vector3(0, y, -6.8), Vector3(0, 0, 90))
 	for p in [[-8, -4.5], [-7, -5.2], [-7.4, -4.3], [8, -4.6], [7.1, -5.3], [9, -3], [-9.4, -2.5]]:

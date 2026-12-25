@@ -47,7 +47,7 @@ ents = [
     E("enemy", 15, 29, id="cargo_drones", encounter="cargo_drones", sprite="drone", path=[[15, 29], [13, 31], [21, 31], [21, 29]], **{"if": ["boarded", "!won"]}),
     E("boss", 18, 31, sprite="adjudicator", id="boss", talk=[["", "boss_before"]], label="Adjudicator", light="d08bff", **{"if": ["boarded", "!won"]}),
 ]
-save("understudy", g, name="The Understudy", theme="ship", music="ship", ambient="5c6a94", entities=ents,
+save("understudy", g, name="The Understudy", theme="ship", music="ship", ambient="7c8ab4", entities=ents,
      spawns={"start": [18, 7], "airlock": [18, 24], "helm": [18, 5], "bay": [13, 23]}, on_enter=[["!captain_gone", "intro"]])
 
 # ---- Lull: the moor
@@ -96,7 +96,7 @@ ents = trees + [
     E("enemy", 24, 9, id="moor_squall", encounter="vault_squall", sprite="squall", path=[[21, 9], [26, 7], [23, 11]]),
     E("exit", 23, 4, map="lull_vault", spawn="start", label="Vault", sprite="gate"),
 ]
-save("lull_moor", g, name="Lull, the Eleven-Minute Moor", theme="moor", music="moor", ambient="6b8f94", fog=0.55, entities=ents,
+save("lull_moor", g, name="Lull, the Eleven-Minute Moor", theme="moor", music="moor", ambient="7fa3a6", fog=0.5, entities=ents,
      spawns={"start": [23, 35], "vault": [23, 6]}, on_enter=[["!seen_moor", "moor_arrive"]], seen="seen_moor")
 
 # ---- The Tide Vault
@@ -115,7 +115,7 @@ ents = [
     prop("tide", 19, 4, talk=[["", "core"]], light="5fc8ff", label="The held tide", w=2, big=True), prop("pillar", 15, 4, light="5fc8ff"), prop("pillar", 24, 4, light="5fc8ff"),
     E("exit", 19, 30, map="lull_moor", spawn="vault", label="Way out", sprite="exit"),
 ]
-save("lull_vault", g, name="The Tide Vault", theme="vault", music="vault", ambient="6a5f94", entities=ents,
+save("lull_vault", g, name="The Tide Vault", theme="vault", music="vault", ambient="8278b0", entities=ents,
      spawns={"start": [19, 28]}, on_enter=[["!seen_vault", "vault_enter"]], seen="seen_vault")
 for n in ("understudy", "lull_moor", "lull_vault"):
     print(n); print("\n".join(json.load(open(OUT + n + ".json"))["rows"]))

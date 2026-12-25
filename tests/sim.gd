@@ -18,7 +18,7 @@ func _go() -> void:
 				G.heal_all()
 				var m := BattleModel.new()
 				var e: Dictionary = C.data.encounters[step[0]]
-				m.setup(G.party(), e.enemies, {"seed": i * 77 + 5, "stage": e.stage})
+				m.setup(G.party(), e.enemies, {"seed": i * 77 + 5, "stage": e.stage, "story": "story" in OS.get_cmdline_user_args()})
 				while m.winner() < 0 and m.turn < 300:
 					m.next_turn()
 					var guard := 0

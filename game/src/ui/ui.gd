@@ -148,3 +148,8 @@ static func emphasis(text: String) -> String:
 		else:
 			out += ch
 	return out
+
+
+## Gives a button keyboard focus once it is on screen.
+static func focus(c: Control) -> void:
+	(func(): if is_instance_valid(c) and c.is_inside_tree(): c.grab_focus()).call_deferred()

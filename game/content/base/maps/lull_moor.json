@@ -2,8 +2,8 @@
  "name": "Lull, the Eleven-Minute Moor",
  "theme": "moor",
  "music": "moor",
- "ambient": "6b8f94",
- "fog": 0.55,
+ "ambient": "7fa3a6",
+ "fog": 0.5,
  "entities": [
   {
    "type": "prop",

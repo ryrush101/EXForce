@@ -13,6 +13,7 @@ var plates := {}        # unit key -> widgets floating over enemies
 var cards := {}         # unit key -> widgets in the party panel
 var kevins := {}
 var autoplay := false
+var cinematic := false        # hides name tags while the camera shows off
 var auto_rng := 0
 var encounter: Dictionary
 var timeline := UI.hbox(5)
@@ -82,7 +83,7 @@ func _add_rig(u: Dictionary) -> void:
 
 func _place(time := 0.45) -> void:
 	for u in model.units:
-		if u.hp > 0 or u.side == 0:
+		if rigs.has(u.key) and (u.hp > 0 or u.side == 0):
 			create_tween().tween_property(rigs[u.key], "position", _slot(u), time).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN_OUT)
 
 
@@ -143,7 +144,7 @@ func _build_ui() -> void:
 	logbox.position = Vector2(24, 92)
 	logbox.add_theme_color_override("font_shadow_color", Color.BLACK)
 	r.add_child(tray)
-	tray.position = Vector2(312, 500)
+	tray.position = Vector2(312, 484)
 	banner.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	banner.add_theme_constant_override("outline_size", 12)
 	banner.add_theme_color_override("font_outline_color", Color("0d0b16"))
@@ -151,7 +152,9 @@ func _build_ui() -> void:
 	banner.size = Vector2(1280, 60)
 	banner.position = Vector2(0, 170)
 	banner.modulate.a = 0
-	help.position = Vector2(312, 690)
+	help.position = Vector2(24, 691)
+	help.add_theme_constant_override("outline_size", 5)
+	help.add_theme_color_override("font_outline_color", UI.INK)
 	r.add_child(help)
 	_refresh()
 
@@ -218,7 +221,6 @@ func _refresh() -> void:
 			for t in u.weak:
 				w += "[color=#%s]%s[/color] " % [_color(t).to_html(false), t.capitalize()]
 			p.row.text = "[outline_size=6][outline_color=#0d0b16]" + w + "\n" + _status_text(u) + "[/outline_color][/outline_size]"
-			p.root.visible = u.hp > 0
 	UI.clear(timeline)
 	var i := 0
 	for u in model.forecast(10):
@@ -255,6 +257,7 @@ func _chip(u: Dictionary, now: bool) -> Control:
 
 
 func _process(_d: float) -> void:
+	var taken: Array[Rect2] = []
 	for k in plates:
 		var u: Dictionary = plates[k].unit
 		var r: Node3D = rigs[k]
@@ -265,6 +268,16 @@ func _process(_d: float) -> void:
 		# Unprojected in window pixels, so convert to the scaled interface.
 		var k2: Vector2 = ui.get_child(0).get_viewport_rect().size / Vector2(stage.cam.get_viewport().get_visible_rect().size)
 		node.position = (s * k2 - Vector2(75, 40)).clamp(Vector2(4, 96), Vector2(1030, 560))
+		if node.position.x > 770: node.position.y = maxf(node.position.y, 134)      # stay clear of the cue panel
+		node.visible = u.hp > 0 and not cinematic and not stage.cam.is_position_behind(top) and Rect2(-40, -40, 1360, 800).has_point(s * k2)
+		if not node.visible: continue
+		# Name tags step aside rather than overlap.
+		var box := Rect2(node.position, Vector2(230, 58))
+		for i in 4:
+			for other in taken:
+				if box.intersects(other): box.position.y = other.position.y - 60 if other.position.y > (200 if box.position.x > 770 else 160) else other.end.y + 2
+		taken.append(box)
+		node.position = box.position
 	if _reticle.visible:
 		_reticle.rotate_y(_d * 2.0)
 
@@ -284,6 +297,7 @@ func show_banner(text: String, time := 1.2, color := UI.GOLD) -> void:
 
 
 func letterbox(on: bool) -> void:
+	cinematic = on
 	var t := create_tween().set_parallel().set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
 	t.tween_property(bars[0], "position:y", 0.0 if on else -90.0, 0.35)
 	t.tween_property(bars[1], "position:y", 630.0 if on else 720.0, 0.35)
@@ -345,10 +359,14 @@ func _ai_turn(u: Dictionary) -> void:
 func _player_turn(u: Dictionary) -> void:
 	Sfx.play("move", 1.3)
 	while u.hp > 0 and u.ap > 0 and model.winner() < 0:
-		stage.home(0.5)
+		_frame_player(u)
 		_refresh()
 		var c = await _ask(u)
+		_reticle.visible = false
+		help.text = ""
 		if c == null:
+			menu_panel.visible = false
+			info_panel.visible = false
 			return
 		menu_panel.visible = false
 		info_panel.visible = false
@@ -356,6 +374,15 @@ func _player_turn(u: Dictionary) -> void:
 			Game.take(c.id)
 		await play(model.act(c.id, c.target))
 	_refresh()
+
+
+## Slides the set to the right so the menu never covers whoever is acting.
+func _frame_player(u: Dictionary) -> void:
+	stage.shot(Vector3(-2.7, 2.9, 9.8), Vector3(-2.2, 0.95, 0), 0.45, 46)
+	stage.spot_target = rigs[u.key].position
+	_reticle.visible = true
+	_reticle.scale = Vector3.ONE * 0.85
+	_reticle.position = rigs[u.key].position + Vector3(0, 0.05, 0)
 
 
 ## Lets the player pick an action and a target. Returns null to end the turn.
@@ -374,6 +401,7 @@ func _ask(u: Dictionary) -> Variant:
 		if s.target in ["enemy", "ally", "fallen"]:
 			t = await _target(u, pick, list)
 			if t == null:
+				_frame_player(u)
 				continue
 		return {"id": pick, "target": t}
 	return null
@@ -432,9 +460,9 @@ func _menu(u: Dictionary, page: String) -> String:
 	for b in row.get_children(): b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	menu.add_child(row)
 	menu_panel.reset_size()
-	menu_panel.position.y = 700 - menu_panel.get_combined_minimum_size().y
+	menu_panel.position.y = 680 - menu_panel.get_combined_minimum_size().y
 	if first == null: first = row.get_child(row.get_child_count() - 1)
-	first.grab_focus.call_deferred()
+	UI.focus(first)
 	_picker = {"page": page}
 	var c = await chosen
 	_picker = {}
@@ -455,7 +483,7 @@ func _show_info(t: String) -> void:
 	info.text = t
 	info_panel.visible = true
 	info_panel.reset_size()
-	info_panel.position = Vector2(342, 700 - info_panel.get_combined_minimum_size().y)
+	info_panel.position = Vector2(342, 680 - info_panel.get_combined_minimum_size().y)
 
 
 func _target(u: Dictionary, id: String, list: Array) -> Variant:
