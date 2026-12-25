@@ -1,0 +1,330 @@
+{
+ "name": "The Tide Vault",
+ "theme": "vault",
+ "music": "vault",
+ "ambient": "6a5f94",
+ "entities": [
+  {
+   "type": "prop",
+   "x": 15,
+   "y": 26,
+   "sprite": "pillar",
+   "light": "d08bff"
+  },
+  {
+   "type": "prop",
+   "x": 23,
+   "y": 26,
+   "sprite": "pillar",
+   "light": "d08bff"
+  },
+  {
+   "type": "prop",
+   "x": 14,
+   "y": 13,
+   "sprite": "pillar",
+   "light": "8fd0ff"
+  },
+  {
+   "type": "prop",
+   "x": 24,
+   "y": 13,
+   "sprite": "pillar",
+   "light": "8fd0ff"
+  },
+  {
+   "type": "prop",
+   "x": 14,
+   "y": 18,
+   "sprite": "pillar"
+  },
+  {
+   "type": "prop",
+   "x": 24,
+   "y": 18,
+   "sprite": "pillar"
+  },
+  {
+   "type": "chime",
+   "x": 16,
+   "y": 14,
+   "id": "low",
+   "sprite": "chime_low",
+   "label": "Low chime",
+   "light": "6f8fff"
+  },
+  {
+   "type": "chime",
+   "x": 19,
+   "y": 15,
+   "id": "mid",
+   "sprite": "chime_mid",
+   "label": "Middle chime",
+   "light": "a08bff"
+  },
+  {
+   "type": "chime",
+   "x": 22,
+   "y": 14,
+   "id": "high",
+   "sprite": "chime_high",
+   "label": "High chime",
+   "light": "ff9ae0"
+  },
+  {
+   "type": "gate",
+   "x": 18,
+   "y": 11,
+   "w": 3,
+   "sprite": "tone_door",
+   "talk": [
+    [
+     "",
+     "tune_door"
+    ]
+   ],
+   "label": "Listening door",
+   "light": "d08bff",
+   "if": "!tune_open"
+  },
+  {
+   "type": "gate",
+   "x": 30,
+   "y": 14,
+   "w": 1,
+   "h": 3,
+   "sprite": "wood_door",
+   "talk": [
+    [
+     "",
+     "box_door"
+    ]
+   ],
+   "label": "Door number 7",
+   "light": "ffc65a",
+   "if": "!box_open"
+  },
+  {
+   "type": "prop",
+   "x": 34,
+   "y": 12,
+   "sprite": "opera_seat",
+   "talk": [
+    [
+     "",
+     "box_seat"
+    ]
+   ],
+   "label": "Velvet seat",
+   "light": "ffc65a"
+  },
+  {
+   "type": "prop",
+   "x": 32,
+   "y": 16,
+   "sprite": "rail",
+   "w": 2
+  },
+  {
+   "type": "prop",
+   "x": 34,
+   "y": 16,
+   "sprite": "rail",
+   "w": 2
+  },
+  {
+   "type": "prop",
+   "x": 36,
+   "y": 11,
+   "sprite": "lamp",
+   "light": "ffc890"
+  },
+  {
+   "type": "chest",
+   "x": 4,
+   "y": 9,
+   "id": "vault_chest",
+   "items": [
+    [
+     "jolt",
+     1
+    ],
+    [
+     "emberglass",
+     1
+    ],
+    [
+     "coldsalt",
+     1
+    ]
+   ],
+   "label": "Hask strongbox"
+  },
+  {
+   "type": "chest",
+   "x": 13,
+   "y": 4,
+   "id": "core_chest",
+   "items": [
+    [
+     "patch_kit",
+     2
+    ]
+   ],
+   "label": "Hask strongbox"
+  },
+  {
+   "type": "prop",
+   "x": 3,
+   "y": 13,
+   "sprite": "pillar",
+   "light": "8fd0ff"
+  },
+  {
+   "type": "prop",
+   "x": 9,
+   "y": 9,
+   "sprite": "rubble"
+  },
+  {
+   "type": "prop",
+   "x": 12,
+   "y": 16,
+   "sprite": "rubble"
+  },
+  {
+   "type": "prop",
+   "x": 25,
+   "y": 9,
+   "sprite": "rubble"
+  },
+  {
+   "type": "enemy",
+   "x": 6,
+   "y": 12,
+   "id": "vault_patrol",
+   "encounter": "vault_patrol",
+   "sprite": "drone",
+   "path": [
+    [
+     6,
+     12
+    ],
+    [
+     8,
+     15
+    ],
+    [
+     5,
+     15
+    ]
+   ]
+  },
+  {
+   "type": "enemy",
+   "x": 19,
+   "y": 7,
+   "id": "vault_guard",
+   "encounter": "vault_guard",
+   "sprite": "bailiff",
+   "path": [
+    [
+     16,
+     7
+    ],
+    [
+     22,
+     7
+    ]
+   ]
+  },
+  {
+   "type": "prop",
+   "x": 19,
+   "y": 4,
+   "sprite": "tide",
+   "talk": [
+    [
+     "",
+     "core"
+    ]
+   ],
+   "light": "5fc8ff",
+   "label": "The held tide",
+   "w": 2,
+   "big": true
+  },
+  {
+   "type": "prop",
+   "x": 15,
+   "y": 4,
+   "sprite": "pillar",
+   "light": "5fc8ff"
+  },
+  {
+   "type": "prop",
+   "x": 24,
+   "y": 4,
+   "sprite": "pillar",
+   "light": "5fc8ff"
+  },
+  {
+   "type": "exit",
+   "x": 19,
+   "y": 30,
+   "map": "lull_moor",
+   "spawn": "vault",
+   "label": "Way out",
+   "sprite": "exit"
+  }
+ ],
+ "spawns": {
+  "start": [
+   19,
+   28
+  ]
+ },
+ "on_enter": [
+  [
+   "!seen_vault",
+   "vault_enter"
+  ]
+ ],
+ "seen": "seen_vault",
+ "rows": [
+  "                                        ",
+  "           #################            ",
+  "           #################            ",
+  "           #vvvvvvvvvvvvvvv#            ",
+  "           #vvvvvvvvvvvvvvv#            ",
+  "           #vvvvvvvvvvvvvvv#            ",
+  "  ##########vvvvvvvvvvvvvvv#            ",
+  "  ##########vvvvvvvvvvvvvvv#            ",
+  "  #vvvvvvv##vvvvvvvvvvvvvvv#            ",
+  "  #vvvvvvv##vvvvvvvvvvvvvvv#  ########  ",
+  "  #vvvvvvv########vvv#######  ########  ",
+  "  #vvvvvvv# ######vvv######   #vvvvvv#  ",
+  "  #vvvvvvv###vvvvvvvvvvvvv#####vvvvvv#  ",
+  "  #vvvvvvv###vvvvvvvvvvvvv#####vvvvvv#  ",
+  "  #vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv#  ",
+  "  ##vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv#  ",
+  "   #vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv#  ",
+  "   #vvvvvvvvvvvvvvvvvvvvvv#####vvvvvv#  ",
+  "   ##########vvvvvvvvvvvvv#   ########  ",
+  "            #vvvvvvvvvvvvv#             ",
+  "            ######vvv######             ",
+  "                 #vvv#                  ",
+  "                 #vvv#                  ",
+  "              ####vvv####               ",
+  "              ####vvv####               ",
+  "              #vvvvvvvvv#               ",
+  "              #vvvvvvvvv#               ",
+  "              #vvvvvvvvv#               ",
+  "              #vvvvvvvvv#               ",
+  "              #vvvvvvvvv#               ",
+  "              #vvvvvvvvv#               ",
+  "              ###########               ",
+  "                                        ",
+  "                                        "
+ ]
+}

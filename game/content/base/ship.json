@@ -1,0 +1,4 @@
+{"rooms": {
+ "workshop": {"name": "Workshop", "cost": {"ferrite": 8, "emberglass": 3, "resonite": 1}, "blurb": "Bao gets an anvil. Your weapon is rebuilt around the alien alloy.", "effect": "Forges a Prototype weapon for your class, and everyone deals +1 damage.", "color": "ff9a4a"},
+ "infirmary": {"name": "Infirmary", "cost": {"ferrite": 8, "coldsalt": 3, "resonite": 1}, "blurb": "Idris gets a door that closes, and a cold room for the good medicine.", "effect": "Heals the party after every fight, and gives you a Coldsalt Weave and two Jolt Ampoules.", "color": "8fe0d8"}
+}}

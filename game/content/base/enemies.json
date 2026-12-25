@@ -1,0 +1,103 @@
+{
+ "enemies": {
+  "drone": {
+   "name": "Ledger Drone",
+   "rig": "drone",
+   "hp": 20,
+   "def": 12,
+   "hit": 6,
+   "damage": 5,
+   "speed": 7,
+   "shield": 2,
+   "weak": [
+    "arc",
+    "kinetic"
+   ],
+   "row": "back",
+   "skills": [
+    "staple",
+    "final_notice"
+   ],
+   "xp": 20,
+   "desc": "Counts your things. Wants your things."
+  },
+  "bailiff": {
+   "name": "Hask Bailiff",
+   "rig": "bailiff",
+   "hp": 40,
+   "def": 12,
+   "hit": 7,
+   "damage": 8,
+   "speed": 3,
+   "shield": 3,
+   "weak": [
+    "sonic",
+    "kinetic"
+   ],
+   "row": "front",
+   "skills": [
+    "stamp",
+    "garnish"
+   ],
+   "xp": 35,
+   "desc": "Living weather in a ceramic bell, with a stamp of office."
+  },
+  "squall": {
+   "name": "Hask Squall",
+   "rig": "squall",
+   "hp": 30,
+   "def": 13,
+   "hit": 7,
+   "damage": 7,
+   "speed": 5,
+   "shield": 2,
+   "weak": [
+    "heat",
+    "corrosive",
+    "sonic"
+   ],
+   "row": "back",
+   "skills": [
+    "bolt",
+    "gust",
+    "underwrite"
+   ],
+   "xp": 35,
+   "desc": "The part of the storm that files the paperwork."
+  },
+  "adjudicator": {
+   "name": "Adjudicator Ninefold Thunder",
+   "rig": "adjudicator",
+   "hp": 150,
+   "def": 13,
+   "hit": 9,
+   "damage": 11,
+   "speed": 8,
+   "shield": 5,
+   "weak": [
+    "sonic",
+    "arc"
+   ],
+   "phase": {
+    "at": 0.5,
+    "weak": [
+     "heat",
+     "corrosive",
+     "kinetic"
+    ],
+    "shield": 5,
+    "skill": "witnesses",
+    "line": "The court will now hear from the staplers."
+   },
+   "row": "front",
+   "boss": true,
+   "skills": [
+    "gavel",
+    "audit",
+    "overruled"
+   ],
+   "xp": 120,
+   "desc": "Has never lost a case. Has never allowed one to finish."
+  }
+ }
+}

@@ -1,0 +1,257 @@
+{"dialogue": {
+"intro": [
+ {"s": "narrator", "t": "PROVISIONAL FLEET RESCUE TENDER *UNDERSTUDY*. Halfpenny system, outer tide. Day 14,611 of a six-month emergency."},
+ {"s": "thackeray", "t": "You. Clerk. You're holding a clipboard, so you look like you know where things are."},
+ {"choices": [
+  {"t": "I know where the clipboards are, Captain.", "goto": "intro_a"},
+  {"t": "I've been aboard for nine hours, Captain.", "goto": "intro_b"},
+  {"t": "Technically it's an actor's clipboard. It's a prop.", "if": "bg:understudy", "goto": "intro_c"}]}],
+"intro_a": [{"s": "thackeray", "t": "That already puts you ahead of the last clerk."}, {"goto": "intro_2"}],
+"intro_b": [{"s": "thackeray", "t": "Then you're the most rested person on the ship. Congratulations."}, {"goto": "intro_2"}],
+"intro_c": [{"s": "ottoline", "t": "Oh, wonderful. They sent us an actor. I can tell from how nobody has heard of them."}, {"s": "thackeray", "t": "Ignore the lamp."}, {"goto": "intro_2"}],
+"intro_2": [
+ {"s": "thackeray", "t": "The Ondrai want a signature before they'll open the next tide lock. In person. In triplicate. I'll take the shuttle and be back by supper."},
+ {"s": "thackeray", "t": "While I'm gone, somebody has to survey three planets so that Fleet can pretend we were busy. Point the ship, scan the rocks, mine whatever's worth having."},
+ {"s": "ottoline", "t": "Captain, I ran four thousand moving parts live, every night, for eleven years. I can survey three rocks."},
+ {"s": "thackeray", "t": "You can. You're not allowed. Regulations say a human holds the clipboard."},
+ {"s": "ottoline", "t": "I have read the regulations. The plot is thin."},
+ {"s": "thackeray", "t": "Clerk, meet Ottoline. She used to run the stage machinery at an opera house. Now she runs my ship, and she reviews things. You'll get used to it. I haven't."},
+ {"do": [["flag", "captain_gone"], ["quest", "survey", 1], ["quest", "room", 1], ["sound", "airlock"]]},
+ {"s": "narrator", "t": "The shuttle leaves. The bridge is suddenly full of nobody in charge."},
+ {"s": "ottoline", "t": "Well. The house lights are down and the understudy is holding a clipboard. Take the helm when you're ready, darling. Or meet the crew first. They're better company than they look."}],
+
+"ottoline_1": [
+ {"s": "ottoline", "t": "Yes? I'm listening. I'm also balancing the reactor, but you're easier."},
+ {"choices": [
+  {"t": "What exactly are you?", "goto": "otto_what"},
+  {"t": "Any advice for a fight?", "goto": "otto_fight"},
+  {"t": "What should I be doing?", "goto": "otto_hint"},
+  {"t": "Nothing. Carry on.", "goto": "otto_bye"}]}],
+"otto_what": [
+ {"s": "ottoline", "t": "I was the stage engine of the Meridian, the finest opera house ever put in orbit. Flying castles. Working storms. A real lake, once, for eleven minutes."},
+ {"s": "ottoline", "t": "Then it closed. I don't remember the closing night. I remember everything else, so you can imagine how that sits."},
+ {"s": "ottoline", "t": "The Fleet found me in a warehouse, screwed me to a rescue tender and asked if I could do doors."},
+ {"choices": [{"t": "Can you do doors?", "goto": "otto_doors"}, {"t": "I'm sorry about the opera house.", "goto": "otto_sorry"}]}],
+"otto_doors": [{"s": "ottoline", "t": "I do the best doors in the Fleet. Listen to this one. Hear that? That's a door with *intent*."}, {"goto": "ottoline_1"}],
+"otto_sorry": [{"s": "ottoline", "t": "Don't be kind to me before lunch. I haven't the lighting for it."}, {"goto": "ottoline_1"}],
+"otto_fight": [
+ {"s": "ottoline", "t": "Watch the timeline, hit what they're weak to, and break the shield. A broken shield means they lose their place and take half again as much."},
+ {"s": "ottoline", "t": "I'll call a cue: two kinds of damage, in order. Give me what I ask for and the Spotlight fills. Fill it, and somebody gets a Showstopper."},
+ {"s": "ottoline", "t": "Do it with style and I'll say so in the review. Do it without, and I will also say so."}, {"goto": "ottoline_1"}],
+"otto_hint": [
+ {"if": "quest:survey:6", "goto": "hint_6"}, {"if": "quest:survey:5", "goto": "hint_5"}, {"if": "quest:room:2", "goto": "hint_room"}, {"if": "quest:survey:4", "goto": "hint_4"}, {"if": "quest:survey:3", "goto": "hint_3"}, {"if": "quest:survey:2", "goto": "hint_2"},
+ {"s": "ottoline", "t": "The helm, darling. It's the large glowing thing at the front of the bridge. It has been glowing at you for some time."}],
+"hint_2": [{"s": "ottoline", "t": "Fly to a planet, slip into orbit and tune the sensors. Three bands each: minerals, life and signals. A steady hand on the dial makes the roll easier."}],
+"hint_3": [{"s": "ottoline", "t": "Something on Lull repeats every eleven minutes. Take the team down from orbit. And mine a few rocks on the way, would you? We have a whole empty bay and nothing to put in it."}],
+"hint_4": [{"s": "ottoline", "t": "Take that humming alloy to Dr. Kowalczyk in the lab, port side. Mind the eyebrows. They're growing back."}],
+"hint_room": [{"s": "ottoline", "t": "The empty bay, aft of the lab. You'll need eight ferrite, and either three emberglass from Scald or three coldsalt from Bixby's Regret. The alloy does the rest."}],
+"hint_5": [{"s": "ottoline", "t": "The cargo hold! Where the *boarding party* is! I don't know how to light this more clearly!"}],
+"hint_6": [{"s": "ottoline", "t": "Nothing on tonight. Fly about. Mine something. Or use the rehearsal console in the hold, and I'll give you a fight worth reviewing."}],
+"otto_bye": [{"s": "ottoline", "t": "I always do."}],
+
+"bao_1": [
+ {"s": "bao", "t": "You must be the clerk. Sergeant Adeyemi. Bao. Do you want some bread? You look like someone who's about to need bread."},
+ {"choices": [
+  {"t": "Yes, please.", "goto": "bao_bread", "if": "!bao_loaf"},
+  {"t": "What's your job aboard?", "goto": "bao_job"},
+  {"t": "What are the Hask?", "goto": "bao_hask"},
+  {"t": "I should get on.", "goto": "bao_bye"}]}],
+"bao_bread": [{"do": [["flag", "bao_loaf"], ["item", "ration_loaf", 2]]}, {"s": "bao", "t": "Seeded. There's a rye proving in the torpedo tube. We don't have torpedoes, so it's fine."}, {"goto": "bao_1"}],
+"bao_job": [{"s": "bao", "t": "When a door has to open and doesn't want to, that's me. When it has to stay shut, also me. In between, I bake. It keeps my hands from remembering things."}, {"goto": "bao_1"}],
+"bao_hask": [
+ {"s": "bao", "t": "Weather. Old, clever weather that got tired of blowing away, so it moved into bells. Now they buy up debts and come to collect."},
+ {"s": "bao", "t": "They took my town when I was nine. Not burned. *Repossessed.* A bailiff put a sticker on the school. Kinetic hits and loud noises crack the glaze. Remember that."},
+ {"do": [["log", "hask"]]}, {"goto": "bao_1"}],
+"bao_bye": [{"s": "bao", "t": "Eat something. That's an order. Can I give you orders? Nobody's sure."}],
+"bao_2": [{"s": "bao", "t": "That was good work down there. You kept your head, and most of ours."}, {"s": "bao", "t": "You know what a captain is? Somebody who's as scared as you are and does the paperwork anyway. Just saying."}],
+"bao_3": [{"s": "bao", "t": "Captain. Acting Captain. It suits you. I made a cake. It says 'Sorry For Your Promotion'."}],
+
+"wren_1": [
+ {"s": "wren", "t": "Don't touch the green one. Or do, and tell me what happens. Dr. Kowalczyk. Wren. I've been thrown out of three institutes."},
+ {"choices": [
+  {"t": "What for?", "goto": "wren_why"},
+  {"t": "What are the tides, exactly?", "goto": "wren_tides"},
+  {"t": "I'll leave you to it.", "goto": "wren_bye"}]}],
+"wren_why": [{"s": "wren", "t": "Being right. The first time they were polite. The third time there was a catapult. It was my catapult, admittedly."}, {"goto": "wren_1"}],
+"wren_tides": [
+ {"s": "wren", "t": "Currents in deep space. They swell, they drain. Catch one and you cross light-years between breakfast and lunch. Miss it and you're having a very long lunch."},
+ {"s": "wren", "t": "And they're going out. Every table I have says so. Tides don't *go out*, not all of them, not at once. Somebody would have to pull a plug."},
+ {"s": "wren", "t": "I published that. Hence the catapult."}, {"goto": "wren_1"}],
+"wren_bye": [{"s": "wren", "t": "If you hear a bang, that's fine. If you hear me say 'huh', run."}],
+"wren_wait": [{"s": "wren", "t": "I've seen your scan of Lull. Eleven minutes, on the dot, for what looks like nine thousand years. Bring me a piece of whatever is doing that. Please. I'll be so good."}],
+"wren_study": [
+ {"s": "wren", "t": "Oh. Oh, look at you. It's humming. Do you hear it? That's the tide table. It's humming the *tide table*."},
+ {"s": "wren", "t": "I can wake it up gently or I can wake it up fast. Gently is my least favourite word, but it's your clipboard."},
+ {"choices": [
+  {"t": "Gently. Match its note.", "check": {"attr": "wits", "dc": 12, "label": "Tune the resonator"}, "pass": "study_good", "fail": "study_ok"},
+  {"t": "Fast. Hit it with everything.", "check": {"attr": "nerve", "dc": 15, "label": "Hold on to something"}, "pass": "study_great", "fail": "study_bang"},
+  {"t": "Hold it up to Ottoline's light.", "if": "quest:box_seven:2", "goto": "study_light"}]}],
+"study_good": [{"s": "wren", "t": "There! It answered. Same key, half a beat late. That's not an echo. That's *manners*."}, {"goto": "study_end"}],
+"study_ok": [{"s": "wren", "t": "It's sulking, but it's awake. I'd be sulking too. Nine thousand years, and then us."}, {"goto": "study_end"}],
+"study_great": [{"do": [["item", "resonite", 1]]}, {"s": "wren", "t": "HA! It budded! It made another one! Write that down! Write down that I was calm!"}, {"goto": "study_end"}],
+"study_bang": [{"do": [["sound", "boom"], ["hurt", 6]]}, {"s": "narrator", "t": "There is a flash, and then there are fewer eyebrows in the room."}, {"s": "wren", "t": "Huh."}, {"s": "wren", "t": "No, no, stay, it's fine! That was the *good* huh. It's awake."}, {"goto": "study_end"}],
+"study_light": [{"s": "ottoline", "t": "I'd rather not."}, {"s": "ottoline", "t": "...Very well. Quarter power. Hold it still."}, {"do": [["item", "resonite", 1]]}, {"s": "narrator", "t": "In Ottoline's light the alloy opens like a programme, and there are two of it. For a moment the lamp's beam shakes."}, {"s": "ottoline", "t": "It knew the cue. How did it know the cue?"}, {"goto": "study_end"}],
+"study_end": [
+ {"do": [["flag", "studied"], ["log", "resonite"], ["quest", "room", 2]]},
+ {"s": "wren", "t": "Resonite. It bends to whatever you need, if you ask it in tune. Work a little into the hull and that empty bay could be a real room by tonight."},
+ {"s": "wren", "t": "A workshop for Bao, or an infirmary for Idris. Pick one. The other will only sigh at you."}],
+"wren_2": [{"s": "wren", "t": "The bay, clerk! Build something! I've labelled the alloy 'do not lick' because I know this crew."}],
+"wren_3": [{"s": "wren", "t": "I ran the resonite against the tide tables. Somebody built that vault to *hold* a tide. So where did they put the rest? And who's letting it out?"}, {"s": "wren", "t": "I'm not frightened. I'm just talking quickly."}],
+
+"idris_1": [
+ {"s": "idris", "t": "Hello! Idris Vane, corpsman. Good news: you're healthy. Bad news: I've seen what we fly."},
+ {"choices": [
+  {"t": "Can you patch everyone up?", "goto": "idris_heal"},
+  {"t": "How did you end up here?", "goto": "idris_why"},
+  {"t": "Take care, Idris.", "goto": "idris_bye"}]}],
+"idris_heal": [{"do": [["heal"]]}, {"s": "idris", "t": "There. Everyone's insides are inside. My best work is always invisible, which is how you know it's good."}],
+"idris_why": [{"s": "idris", "t": "I told an admiral the truth about their knee. Beautiful bedside manner, terrible bedside. They posted me as far away as the map went."}, {"goto": "idris_1"}],
+"idris_bye": [{"s": "idris", "t": "That's the plan!"}],
+"idris_3": [{"do": [["heal"]]}, {"s": "idris", "t": "Everyone's patched, Acting Captain. Your blood pressure is now officially a matter of Fleet record. It's thrilling reading."}],
+
+"helm": [
+ {"if": "quest:survey:5", "goto": "helm_busy"},
+ {"if": "quest:survey:2", "goto": "helm_go"},
+ {"s": "ottoline", "t": "Hands on the wheel. Gently. She's older than your career, which I grant is a low bar."},
+ {"s": "ottoline", "t": "Three planets. Orbit each one and tune the sensors. When you find ore, send the drones. When you find something *interesting*, we send you."},
+ {"do": [["quest", "survey", 2]]}, {"goto": "helm_go"}],
+"helm_go": [{"do": [["space"]]}],
+"helm_busy": [{"if": "quest:survey:6", "goto": "helm_go"}, {"s": "ottoline", "t": "Clamped! They've clamped us to a *docket*! Never mind the helm. Cargo hold. Now, please."}],
+
+"bay": [
+ {"if": "rooms_built", "goto": "bay_done"},
+ {"if": "studied", "goto": "bay_build"},
+ {"s": "narrator", "t": "An empty bay. Somebody has chalked PUT SOMETHING HERE on the wall, with an arrow, in case of doubt."}],
+"bay_build": [{"do": [["build"]]}],
+"bay_done": [{"s": "narrator", "t": "The new room hums faintly. It's in tune with the engine now."}],
+"alarm": [
+ {"do": [["sound", "alarm"], ["quest", "survey", 5], ["flag", "boarded"]]},
+ {"s": "ottoline", "t": "Clerk. Something has just docked with us. It did not knock."},
+ {"s": "ottoline", "t": "It's a Hask court-ship. They followed the alloy. They're coming in through the cargo hold, and they've brought *stationery*."},
+ {"s": "bao", "t": "I'll get my maul. You bring everyone else."}],
+
+"moor_arrive": [
+ {"do": [["log", "lull"]]},
+ {"s": "idris", "t": "Lovely. I can't see my feet. I could see them in the brochure."},
+ {"s": "ottoline", "t": "I'm in the drone overhead, before you ask. The signal is north. So are several Hask. The ground is wet, so if anyone has anything electrical to say, say it here."},
+ {"s": "bao", "t": "You can see them coming. If you'd rather not fight, go around. If you would, hit first."}],
+"moor_stone": [
+ {"s": "narrator", "t": "A standing stone, furred with moss. Three marks are cut into it, one above the other: a long line, a short line, and a line between the two."},
+ {"s": "wren", "t": "Long, short, middle. Low, high, middle? It's either music or a very bad fence."}, {"do": [["flag", "knows_tune"]]}],
+"moor_cache": [
+ {"s": "narrator", "t": "A Velmoor trade cache, grown shut with roots. A tag reads: TAKE ONE. LEAVE ONE. WE WILL REMEMBER."},
+ {"choices": [
+  {"t": "Leave a Ration Loaf and take the parcel.", "if": "has:ration_loaf", "goto": "cache_trade"},
+  {"t": "Ease the roots apart. (Take without leaving)", "check": {"attr": "grit", "dc": 13, "label": "Pry the roots"}, "pass": "cache_take", "fail": "cache_fail"},
+  {"t": "Leave it alone.", "goto": "cache_leave"}]}],
+"cache_trade": [{"do": [["take", "ration_loaf"], ["item", "bark_plate"], ["flag", "cache_done"], ["flag", "velmoor_friend"]]}, {"s": "bao", "t": "They'll like that one. It has seeds."}],
+"cache_take": [{"do": [["item", "bark_plate"], ["flag", "cache_done"], ["flag", "velmoor_grudge"]]}, {"s": "ottoline", "t": "They did say they'd remember. I'd have a loaf ready next time."}],
+"cache_fail": [{"do": [["hurt", 4]]}, {"s": "narrator", "t": "The roots close on your hand, firmly, like a teacher. You get it back after a moment."}],
+"cache_leave": [{"s": "narrator", "t": "The roots seem to relax."}],
+"pod": [{"s": "narrator", "t": "The landing pod ticks as it cools."}, {"choices": [{"t": "Return to the Understudy.", "goto": "pod_go"}, {"t": "Stay on Lull.", "goto": "pod_stay"}]}],
+"pod_go": [{"do": [["travel", "understudy", "airlock"]]}],
+"pod_stay": [],
+"vault_enter": [
+ {"s": "wren", "t": "It's warm. It's been shut for nine thousand years, and it's *warm*."},
+ {"s": "ottoline", "t": "Good acoustics. Whoever built this expected an audience."}],
+"tune_door": [
+ {"if": "tune_open", "goto": "tune_done"},
+ {"s": "narrator", "t": "A door without a handle. Three chimes stand in front of it: a low one, a middle one and a high one. The door is listening."},
+ {"choices": [
+  {"t": "Ring the chimes in order.", "goto": "tune_try"},
+  {"t": "Hum at it with confidence.", "check": {"attr": "charm", "dc": 16, "label": "Bluff a door"}, "pass": "tune_bluff", "fail": "tune_flat"},
+  {"t": "Look for a mechanism.", "check": {"attr": "wits", "dc": 15, "label": "Trick the resonance"}, "pass": "tune_trick", "fail": "tune_flat"},
+  {"t": "Step away.", "goto": "pod_stay"}]}],
+"tune_try": [{"s": "ottoline", "t": "Touch the chimes, one at a time. The stone outside had the score, if you were paying attention."}],
+"tune_bluff": [{"s": "narrator", "t": "You hum something you half remember from school. The door opens, possibly out of politeness."}, {"s": "ottoline", "t": "That was flat, and it *worked*. I may need to lie down."}, {"do": [["flag", "tune_open"], ["sound", "door"]]}],
+"tune_trick": [{"s": "narrator", "t": "There's a seam where the hum is thickest. You press it with the clipboard. The door sighs and gives up."}, {"do": [["flag", "tune_open"], ["sound", "door"]]}],
+"tune_flat": [{"s": "narrator", "t": "The door makes a small sound, like a critic closing a notebook."}, {"do": [["hurt", 3]]}],
+"tune_done": [{"s": "narrator", "t": "The door stands open. The chimes are still humming."}],
+"tune_solved": [{"do": [["flag", "tune_open"], ["sound", "door"], ["xp", 15]]}, {"s": "wren", "t": "Low, high, middle! It *was* music! I take back what I said about the fence."}],
+"box_door": [
+ {"if": "box_open", "goto": "box_done"},
+ {"do": [["quest", "box_seven", 1]]},
+ {"s": "narrator", "t": "A narrow side door. Unlike everything else in here it isn't alien. It's painted wood, with a brass 7."},
+ {"s": "ottoline", "t": "..."},
+ {"choices": [
+  {"t": "Use the ceramic key the patrol dropped.", "if": "vault_patrol_won", "goto": "box_key"},
+  {"t": "Break it down.", "if": "class:breacher", "check": {"attr": "grit", "dc": 13, "label": "Shoulder first"}, "pass": "box_force", "fail": "box_stuck"},
+  {"t": "Pick the lock.", "if": "!class:breacher", "check": {"attr": "wits", "dc": 14, "label": "Pick a stage lock"}, "pass": "box_force", "fail": "box_stuck"},
+  {"t": "Ask Ottoline about it.", "goto": "box_ask"},
+  {"t": "Leave it for now.", "goto": "pod_stay"}]}],
+"box_ask": [{"s": "ottoline", "t": "It's a door. I have opinions on doors. I don't have one on this door. Please move along."}],
+"box_key": [{"s": "narrator", "t": "The Hask had a key to it. That's worse, somehow. It turns."}, {"do": [["flag", "box_open"], ["sound", "door"]]}],
+"box_force": [{"s": "narrator", "t": "The door gives way. It smells of dust, velvet and old applause."}, {"do": [["flag", "box_open"], ["sound", "door"]]}],
+"box_stuck": [{"s": "narrator", "t": "The door doesn't move. The people with the key may be patrolling nearby."}],
+"box_done": [{"s": "narrator", "t": "The brass 7 is still warm."}],
+"box_seat": [
+ {"if": "quest:box_seven:2", "goto": "box_after"},
+ {"s": "narrator", "t": "A velvet seat, a brass rail and a view of a blank alien wall. On the seat is a pair of opera glasses, polished this morning."},
+ {"s": "ottoline", "t": "Box Seven. House left. The sightline to the lake was perfect. I set the lamps for it myself."},
+ {"s": "ottoline", "t": "That box was *in my house*. We are sixty light-years from my house."},
+ {"choices": [
+  {"t": "What happened on closing night?", "goto": "box_q1"},
+  {"t": "We'll find out. Together.", "goto": "box_q2"}]}],
+"box_q1": [{"s": "ottoline", "t": "I've told you. I don't know. There are eleven minutes missing, and I've looked for them everywhere a mind can look."}, {"goto": "box_end"}],
+"box_q2": [{"s": "ottoline", "t": "That's a very good line. Don't step on it by saying another."}, {"goto": "box_end"}],
+"box_end": [{"do": [["item", "opera_glasses"], ["log", "box_seven"], ["quest", "box_seven", 2]]}, {"s": "ottoline", "t": "The signal here repeats every eleven minutes. I should like to go back to the ship now."}],
+"box_after": [{"s": "narrator", "t": "The seat still has the shape of someone who sat very still for a very long time."}],
+"core": [
+ {"if": "has_alloy", "goto": "core_done"},
+ {"s": "narrator", "t": "A tide hangs in the middle of the room. A real one, small and blue, folded in on itself and held in a cage of humming alloy."},
+ {"s": "wren", "t": "They stopped it. Somebody stopped a tide and *kept* it. That's not possible. I'd like to see the workings."},
+ {"choices": [
+  {"t": "Take one loose piece of the cage.", "goto": "core_take"},
+  {"t": "Ask the Hask bell what they wanted with it.", "goto": "core_bell"}]}],
+"core_bell": [{"s": "narrator", "t": "The cracked bell on the floor gutters. A voice like distant rain says: *Assets. Must be. Accounted for. Before. The end of. The quarter.*"}, {"s": "idris", "t": "I've had bosses like that."}, {"goto": "core_take"}],
+"core_take": [
+ {"do": [["item", "resonite", 1], ["flag", "has_alloy"], ["log", "vault"], ["quest", "survey", 4], ["sound", "secret"]]},
+ {"s": "narrator", "t": "The piece comes away warm. The little tide shivers, and settles. Somewhere a very long way off, something notices."},
+ {"s": "ottoline", "t": "Back to the pod, please. Quickly, and with dignity. If you can only manage one, quickly."}],
+"core_done": [{"s": "narrator", "t": "The small tide turns over in its sleep."}, {"choices": [{"t": "Have Ottoline bring the pod down. (Return to the ship)", "goto": "pod_go"}, {"t": "Stay a while.", "goto": "pod_stay"}]}],
+
+"boss_before": [
+ {"s": "thunder", "t": "BE UPSTANDING. This court finds one (1) vessel, one (1) stolen asset, and one (1) clerk."},
+ {"s": "thunder", "t": "The debt on this system was purchased this morning. You are parked in it."},
+ {"choices": [
+  {"t": "We found that alloy fairly.", "goto": "boss_fair"},
+  {"t": "Can I see the paperwork?", "check": {"attr": "wits", "dc": 14, "label": "Read the small print"}, "pass": "boss_paper", "fail": "boss_fine"},
+  {"t": "You're trespassing on my ship.", "goto": "boss_mine"}]}],
+"boss_fair": [{"s": "thunder", "t": "FAIR is a kind of weather. It passes."}, {"goto": "boss_go"}],
+"boss_mine": [{"s": "ottoline", "t": "*My* ship, they said. Did everyone hear that? I had chills, and I have no skin."}, {"do": [["flag", "said_my_ship"]]}, {"goto": "boss_go"}],
+"boss_paper": [{"s": "hero", "t": "This is dated tomorrow."}, {"s": "thunder", "t": "...A clerical error."}, {"s": "ottoline", "t": "Oh, that *landed*. Look at it wobble. Go, go, go!"}, {"do": [["flag", "boss_shaken"]]}, {"goto": "boss_go"}],
+"boss_fine": [{"s": "thunder", "t": "It is nine hundred pages. You have read the word WHEREAS. Judgment is entered."}, {"goto": "boss_go"}],
+"boss_go": [{"do": [["fight", "boss"]]}],
+"ending": [
+ {"do": [["quest", "survey", 6], ["flag", "won"], ["heal"]]},
+ {"s": "narrator", "t": "The great bell cracks from rim to crown. Ninefold Thunder leaves through the hole in the hull as nine small, embarrassed breezes."},
+ {"s": "bao", "t": "Is everyone in one piece? Count your pieces."},
+ {"s": "ottoline", "t": "Incoming call from the Ondrai lock. Patching it through. Stand up straight."},
+ {"s": "lockkeeper", "t": "Greetings. We regret to inform the vessel that Captain Imogen Thackeray has been entered into evidence."},
+ {"choices": [{"t": "She's been arrested?", "goto": "end_a"}, {"t": "Entered into *what*?", "goto": "end_a"}]}],
+"end_a": [
+ {"s": "lockkeeper", "t": "Not arrested. She is an exhibit. The case is *Everyone versus The Tide Going Out*. It is expected to last between one and forty years."},
+ {"s": "thackeray", "t": "Is that my ship? Listen, I've ninety seconds and a very patient coral. Who's holding the clipboard?"},
+ {"s": "hero", "t": "...I am."},
+ {"s": "thackeray", "t": "Regulation 14, paragraph C. 'In the captain's absence, command passes to whoever is holding the clipboard.' I wrote it as a joke. They ratified it."},
+ {"s": "bao", "t": "Attention on deck."},
+ {"s": "thackeray", "t": "Find out who's draining the tides. Look after my crew. And don't let the lamp redecorate."},
+ {"s": "ottoline", "t": "Too late."},
+ {"do": [["sound", "secret"], ["flag", "acting_captain"]]},
+ {"s": "ottoline", "t": "Well. Acting Captain. With the emphasis, as ever, on *acting*."},
+ {"choices": [
+  {"t": "I have no idea what I'm doing.", "goto": "end_b"},
+  {"t": "Places, everyone.", "goto": "end_c"}]}],
+"end_b": [{"s": "ottoline", "t": "Nobody does, on opening night. The trick is to walk on as though the furniture is yours."}, {"goto": "end_z"}],
+"end_c": [{"s": "ottoline", "t": "*Oh.* Oh, we're going to have a run."}, {"goto": "end_z"}],
+"end_z": [{"do": [["credits"]]}],
+"rehearsal": [{"if": "!won", "goto": "rehearsal_no"}, {"do": [["rehearse"]]}],
+"rehearsal_no": [{"s": "narrator", "t": "A dusty console marked REHEARSAL. A note is taped over the switch: *Not until opening night. O.*"}],
+"bunk": [{"s": "narrator", "t": "Your bunk. It's eleven inches wide and has a view of a pipe."}, {"choices": [{"t": "Sleep. (Heal everyone and save)", "goto": "bunk_go"}, {"t": "Not now.", "goto": "pod_stay"}]}],
+"bunk_go": [{"do": [["heal"], ["save"]]}, {"s": "narrator", "t": "You sleep like a filed document."}],
+"locker": [{"do": [["item", "spotter_drone"], ["flag", "locker_open"]]}, {"s": "narrator", "t": "A locker marked PREVIOUS CLERK. It holds one small drone and a note that says 'good luck'."}],
+"oven": [{"s": "narrator", "t": "A loaf the size of a toddler. There's a rank insignia baked into the crust."}],
+"plaque": [{"s": "narrator", "t": "*UNDERSTUDY*. Rescue tender. Temporarily commissioned, forty years ago."}],
+"room_workshop": [{"s": "bao", "t": "An anvil. A real anvil. I'm not crying, it's the ventilation."}],
+"room_infirmary": [{"do": [["heal"]]}, {"s": "idris", "t": "It has a *door*. That closes! Do you know how much better bad news is behind a door?"}]
+}}

@@ -1,0 +1,19 @@
+{"crew": {
+ "bao": {"name": "Bao Adeyemi", "title": "Sergeant", "class": "breacher", "weapon": "maul", "armor": "vest", "attrs": {"grit": 4, "aim": 1, "wits": 1, "nerve": 3, "charm": 2}, "skills": ["bao_swing", "bread", "hold_line"], "tree": ["bao_swing", "bread", "hold_line", "knee_first", "thick_skull"], "showstopper": "whole_loaf", "row": "front",
+  "look": {"weapon": "maul", "build": 1.28, "height": 1.07, "beard": true, "hair_style": "buzz", "skin": "5f3a28", "hair": "2a2028", "suit": "5a6b4a", "trim": "e8a33d"}},
+ "wren": {"name": "Wren Kowalczyk", "title": "Doctor", "class": "crackpot", "weapon": "beaker_gun", "armor": "coat", "attrs": {"grit": 1, "aim": 2, "wits": 4, "nerve": 2, "charm": 1}, "skills": ["acid_flask", "unstable_idea"], "row": "back",
+  "look": {"weapon": "beaker", "coat": true, "armor": false, "hair_style": "wild", "hair": "a8602c", "glasses": true, "skin": "f3cdb0", "suit": "7a5a94", "pack": false, "height": 0.97}},
+ "idris": {"name": "Idris Vane", "title": "Corpsman", "class": "corpsman", "weapon": "injector", "armor": "vest", "attrs": {"grit": 2, "aim": 2, "wits": 2, "nerve": 2, "charm": 4}, "skills": ["stitch", "stim"], "row": "back",
+  "look": {"weapon": "kit", "hair_style": "bob", "hair": "3c6a78", "skin": "c08457", "suit": "b8c4cc", "plate": "d8dce0", "trim": "d8465a", "armor": false}}
+},
+"speakers": {
+ "ottoline": {"name": "Ottoline", "rig": "ottoline", "color": "ffc65a", "voice": 1.25},
+ "thackeray": {"name": "Captain Thackeray", "color": "9fd0ff", "voice": 0.95, "look": {"cap": true, "hair_style": "bob", "hair": "c8c8d4", "skin": "e0ac85", "suit": "26364a", "trim": "e8c33d", "armor": false, "pack": false, "eyes": "6a7a50"}},
+ "bao": {"name": "Sergeant Adeyemi", "color": "b7d88a", "voice": 0.7, "crew": "bao"},
+ "wren": {"name": "Dr. Kowalczyk", "color": "d0a0ff", "voice": 1.15, "crew": "wren"},
+ "idris": {"name": "Idris Vane", "color": "8fe0d8", "voice": 1.05, "crew": "idris"},
+ "hero": {"name": "You", "color": "ffffff", "voice": 1.0},
+ "thunder": {"name": "Adjudicator Ninefold Thunder", "rig": "adjudicator", "color": "d08bff", "voice": 0.5},
+ "lockkeeper": {"name": "Ondrai Lockkeeper", "color": "ff9a9a", "voice": 0.6},
+ "narrator": {"name": "", "color": "aab4c8", "voice": 0.0}
+}}

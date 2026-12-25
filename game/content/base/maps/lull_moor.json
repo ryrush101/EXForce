@@ -1,0 +1,602 @@
+{
+ "name": "Lull, the Eleven-Minute Moor",
+ "theme": "moor",
+ "music": "moor",
+ "ambient": "6b8f94",
+ "fog": 0.55,
+ "entities": [
+  {
+   "type": "prop",
+   "x": 21,
+   "y": 5,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 27,
+   "y": 6,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 20,
+   "y": 7,
+   "sprite": "stalk",
+   "light": "7ff0c0"
+  },
+  {
+   "type": "prop",
+   "x": 32,
+   "y": 8,
+   "sprite": "stalk",
+   "light": "7ff0c0"
+  },
+  {
+   "type": "prop",
+   "x": 4,
+   "y": 9,
+   "sprite": "stalk2"
+  },
+  {
+   "type": "prop",
+   "x": 33,
+   "y": 9,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 37,
+   "y": 10,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 37,
+   "y": 11,
+   "sprite": "stalk2",
+   "light": "7ff0c0"
+  },
+  {
+   "type": "prop",
+   "x": 8,
+   "y": 12,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 37,
+   "y": 13,
+   "sprite": "stalk2"
+  },
+  {
+   "type": "prop",
+   "x": 8,
+   "y": 14,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 21,
+   "y": 14,
+   "sprite": "stalk2",
+   "light": "8fd0ff"
+  },
+  {
+   "type": "prop",
+   "x": 28,
+   "y": 14,
+   "sprite": "stalk",
+   "light": "7ff0c0"
+  },
+  {
+   "type": "prop",
+   "x": 38,
+   "y": 14,
+   "sprite": "stalk",
+   "light": "8fd0ff"
+  },
+  {
+   "type": "prop",
+   "x": 16,
+   "y": 15,
+   "sprite": "stalk2",
+   "light": "8fd0ff"
+  },
+  {
+   "type": "prop",
+   "x": 18,
+   "y": 15,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 22,
+   "y": 15,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 23,
+   "y": 15,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 25,
+   "y": 15,
+   "sprite": "stalk2"
+  },
+  {
+   "type": "prop",
+   "x": 10,
+   "y": 16,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 11,
+   "y": 16,
+   "sprite": "stalk"
+  },
+  {
+   "type": "prop",
+   "x": 12,
+   "y": 16,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 13,
+   "y": 17,
+   "sprite": "stalk2",
+   "light": "7ff0c0"
+  },
+  {
+   "type": "prop",
+   "x": 14,
+   "y": 17,
+   "sprite": "rock"
+  },
+  {
+   "type": "prop",
+   "x": 37,
+   "y": 17,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 7,
+   "y": 18,
+   "sprite": "rock"
+  },
+  {
+   "type": "prop",
+   "x": 36,
+   "y": 18,
+   "sprite": "stalk2",
+   "light": "8fd0ff"
+  },
+  {
+   "type": "prop",
+   "x": 18,
+   "y": 19,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 35,
+   "y": 19,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 28,
+   "y": 20,
+   "sprite": "stalk2",
+   "light": "7ff0c0"
+  },
+  {
+   "type": "prop",
+   "x": 31,
+   "y": 20,
+   "sprite": "stalk2",
+   "light": "7ff0c0"
+  },
+  {
+   "type": "prop",
+   "x": 39,
+   "y": 20,
+   "sprite": "stalk2"
+  },
+  {
+   "type": "prop",
+   "x": 9,
+   "y": 21,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 17,
+   "y": 21,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 17,
+   "y": 22,
+   "sprite": "stalk"
+  },
+  {
+   "type": "prop",
+   "x": 41,
+   "y": 22,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 9,
+   "y": 23,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 37,
+   "y": 24,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 36,
+   "y": 25,
+   "sprite": "stalk2",
+   "light": "7ff0c0"
+  },
+  {
+   "type": "prop",
+   "x": 12,
+   "y": 26,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 35,
+   "y": 26,
+   "sprite": "stalk2",
+   "light": "8fd0ff"
+  },
+  {
+   "type": "prop",
+   "x": 42,
+   "y": 26,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 12,
+   "y": 27,
+   "sprite": "rock"
+  },
+  {
+   "type": "prop",
+   "x": 21,
+   "y": 27,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 43,
+   "y": 27,
+   "sprite": "stalk",
+   "light": "7ff0c0"
+  },
+  {
+   "type": "prop",
+   "x": 35,
+   "y": 28,
+   "sprite": "stalk"
+  },
+  {
+   "type": "prop",
+   "x": 42,
+   "y": 28,
+   "sprite": "stalk",
+   "light": "8fd0ff"
+  },
+  {
+   "type": "prop",
+   "x": 25,
+   "y": 29,
+   "sprite": "stalk"
+  },
+  {
+   "type": "prop",
+   "x": 26,
+   "y": 29,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 29,
+   "y": 29,
+   "sprite": "stalk2"
+  },
+  {
+   "type": "prop",
+   "x": 20,
+   "y": 32,
+   "sprite": "stalk"
+  },
+  {
+   "type": "prop",
+   "x": 27,
+   "y": 34,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 19,
+   "y": 35,
+   "sprite": "fern",
+   "solid": false
+  },
+  {
+   "type": "prop",
+   "x": 27,
+   "y": 35,
+   "sprite": "stalk"
+  },
+  {
+   "type": "prop",
+   "x": 19,
+   "y": 36,
+   "sprite": "stalk",
+   "light": "7ff0c0"
+  },
+  {
+   "type": "prop",
+   "x": 21,
+   "y": 5,
+   "sprite": "pillar",
+   "light": "d08bff"
+  },
+  {
+   "type": "prop",
+   "x": 25,
+   "y": 5,
+   "sprite": "pillar",
+   "light": "d08bff"
+  },
+  {
+   "type": "prop",
+   "x": 25,
+   "y": 36,
+   "sprite": "pod",
+   "talk": [
+    [
+     "",
+     "pod"
+    ]
+   ],
+   "light": "ffd890",
+   "w": 2,
+   "label": "Landing pod"
+  },
+  {
+   "type": "prop",
+   "x": 18,
+   "y": 27,
+   "sprite": "stone",
+   "talk": [
+    [
+     "",
+     "moor_stone"
+    ]
+   ],
+   "light": "d08bff",
+   "label": "Standing stone"
+  },
+  {
+   "type": "prop",
+   "x": 6,
+   "y": 9,
+   "sprite": "cache",
+   "talk": [
+    [
+     "",
+     "moor_cache"
+    ]
+   ],
+   "light": "b0ff8a",
+   "label": "Velmoor cache",
+   "if": "!cache_done"
+  },
+  {
+   "type": "chest",
+   "x": 38,
+   "y": 31,
+   "id": "moor_chest",
+   "items": [
+    [
+     "patch_kit",
+     1
+    ],
+    [
+     "ferrite",
+     3
+    ]
+   ],
+   "label": "Supply crate"
+  },
+  {
+   "type": "chest",
+   "x": 32,
+   "y": 31,
+   "id": "moor_chest2",
+   "items": [
+    [
+     "coolant_can",
+     1
+    ]
+   ],
+   "label": "Supply crate"
+  },
+  {
+   "type": "enemy",
+   "x": 14,
+   "y": 23,
+   "id": "moor_drones",
+   "encounter": "moor_drones",
+   "sprite": "drone",
+   "path": [
+    [
+     15,
+     22
+    ],
+    [
+     11,
+     20
+    ],
+    [
+     15,
+     20
+    ]
+   ]
+  },
+  {
+   "type": "enemy",
+   "x": 32,
+   "y": 17,
+   "id": "moor_bailiff",
+   "encounter": "moor_bailiff",
+   "sprite": "bailiff",
+   "path": [
+    [
+     31,
+     17
+    ],
+    [
+     35,
+     11
+    ],
+    [
+     30,
+     12
+    ]
+   ]
+  },
+  {
+   "type": "enemy",
+   "x": 24,
+   "y": 9,
+   "id": "moor_squall",
+   "encounter": "vault_squall",
+   "sprite": "squall",
+   "path": [
+    [
+     21,
+     9
+    ],
+    [
+     26,
+     7
+    ],
+    [
+     23,
+     11
+    ]
+   ]
+  },
+  {
+   "type": "exit",
+   "x": 23,
+   "y": 4,
+   "map": "lull_vault",
+   "spawn": "start",
+   "label": "Vault",
+   "sprite": "gate"
+  }
+ ],
+ "spawns": {
+  "start": [
+   23,
+   35
+  ],
+  "vault": [
+   23,
+   6
+  ]
+ },
+ "on_enter": [
+  [
+   "!seen_moor",
+   "moor_arrive"
+  ]
+ ],
+ "seen": "seen_moor",
+ "rows": [
+  "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRRRRRRRRgggRRRRRRRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRRRRRRRggggggRRRRRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRRRRRRRggggggRRRRRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRRRRRRRgggggggRRRRRRRRRRRRRRRRRR",
+  "RRRRRRgRRRRRRRRRRRRRggggggggggRRRRRRRRRRRRRRRR",
+  "RRRRRgggRRRRRRRRRRRRgggggggwwwgggRRRRRRRRRRRRR",
+  "RRRRgggggRRRRRRRRRRRgggggggwwwggggggRRRRRRRRRR",
+  "RRRRggggggRRRRRRRRRRRggggggwwwggggggggRRRRRRRR",
+  "RRRggggggRRRRRRRRRRRRRggggggggggggggggRRRRRRRR",
+  "RRRggggggRRRRRRRRRRRRRRRRgRRRgggggggggRRRRRRRR",
+  "RRRRRgggRRRRRRRRRRRRRRRRRRRRggggggwgggRRRRRRRR",
+  "RRRRRgggggRRRRRRRRRRggRRgRRRgggggwwwgggRRRRRRR",
+  "RRRRRgggggRRRRRRggggggggggggggggwwwwwggRRRRRRR",
+  "RRRRRggggggggRRggggggggggggggggggwwwggRRRRRRRR",
+  "RRRRRRRggggggggggwggggggggggggggggwgggRRRRRRRR",
+  "RRRRRRRgggggggggwwwggggggggggggggggRgRRRRRRRRR",
+  "RRRRRRRRRRgggggggwgRRgRRggggggggggggggRRRRRRRR",
+  "RRRRRRRRRgggggggggRRRRRRRRRRgRRgggggggggRRRRRR",
+  "RRRRRRRRRgggggggggRRRRRRRRRRRRRRRRgggggggRRRRR",
+  "RRRRRRRRggggggggggRRRRRRRRRRRRRRRRggggggggRRRR",
+  "RRRRRRRRRgwwwggggRRRRRRRRRRRRRRRRRRRRgggggRRRR",
+  "RRRRRRRRRRwwwggggRRRRRRRRRRRRRRRRRRRRgggggRRRR",
+  "RRRRRRRRRRwwwggggggRRRRRRRRRRRRRRRRRggggggRRRR",
+  "RRRRRRRRRRRRgggggggRRRRRRRRRRRRRRRRgggggggggRR",
+  "RRRRRRRRRRRRggggggggggRRRRRRRRRRRRRgggggggggRR",
+  "RRRRRRRRRRRRggggggggggggRRRRRRRRRRRggggwwwgRRR",
+  "RRRRRRRRRRRRRRRgggggggggggggRggRRRRRRggwwwgRRR",
+  "RRRRRRRRRRRRRRRRRRggggggggggggggggRRgggwwwRRRR",
+  "RRRRRRRRRRRRRRRRRRgRggggggggggggggRRgggggRRRRR",
+  "RRRRRRRRRRRRRRRRRRRRgggggwRgggggggRRRRRgRRRRRR",
+  "RRRRRRRRRRRRRRRRRRRRggggwwRRRRRggRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRRRRRggggggwggRRRRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRRRRRgggggggggRRRRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRRRRRggggggggRRRRRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRRRRRRRggggggRRRRRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR"
+ ]
+}

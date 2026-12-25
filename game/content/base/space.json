@@ -1,0 +1,25 @@
+{"system": {"halfpenny": {"name": "Halfpenny", "star": "ffb45a", "planets": ["scald", "regret", "lull"]}},
+"planets": {
+ "scald": {"name": "Scald", "pos": [-560, 250], "size": 34, "colors": ["2a0f14", "7a2418", "e2592a", "ffc45a"], "atmos": "ff8a4a", "clouds": 0.25, "seed": 3.1, "banding": 0.2,
+  "blurb": "Volcanic. Surface temperature: rude.",
+  "bands": {"mineral": {"tune": 0.72, "dc": 11, "finds": ["mine_ferrite", "mine_ember"], "hit": "Heavy metal veins, and lava glass by the ton."},
+   "life": {"tune": 0.2, "dc": 12, "log": "glass_rain", "hit": "Nothing alive. But there is something falling on the night side, very slowly."},
+   "signal": {"tune": 0.45, "dc": 10, "hit": "Static, a weather beacon and somebody's cookery programme from forty years ago."}}},
+ "regret": {"name": "Bixby's Regret", "pos": [520, 330], "size": 30, "colors": ["10233c", "2f5f86", "a8d8ea", "f4fbff"], "atmos": "9fe0ff", "clouds": 0.35, "seed": 8.4, "banding": 0.6,
+  "blurb": "Ice all the way down, then a second, worse ice.",
+  "bands": {"mineral": {"tune": 0.33, "dc": 11, "finds": ["mine_salt", "mine_ferrite2"], "hit": "Coldsalt shelves near the poles, and an old meteor full of ferrite."},
+   "life": {"tune": 0.81, "dc": 13, "log": "lights", "give": "singing_ice", "hit": "Under the ice. Lights. They're moving together, and one shard has floated up to the drone like a gift."},
+   "signal": {"tune": 0.55, "dc": 10, "hit": "A single survey marker. It says: DO NOT LICK. — B."}}},
+ "lull": {"name": "Lull", "pos": [90, -430], "size": 38, "colors": ["121f22", "2c4a45", "5d7f66", "b8c9a0"], "atmos": "8fd0b8", "clouds": 0.75, "seed": 5.7, "banding": 0.35,
+  "blurb": "Fog, moss, and a calm that feels rehearsed.",
+  "bands": {"mineral": {"tune": 0.61, "dc": 12, "hit": "Something under the fog reflects like metal and sounds like a choir. It isn't on any chart."},
+   "life": {"tune": 0.4, "dc": 11, "hit": "Moss, spores and four Hask heat traces. Bailiffs. What do debt collectors want with a swamp?"},
+   "signal": {"tune": 0.14, "dc": 11, "finds": ["land_lull"], "hit": "A signal, very old and very patient, repeating every eleven minutes."}}}
+},
+"sites": {
+ "mine_ferrite": {"planet": "scald", "kind": "mine", "name": "Ferrite Ridge", "give": "ferrite", "per": 3, "hazard": 8, "depth": 6, "danger": "Magma"},
+ "mine_ember": {"planet": "scald", "kind": "mine", "name": "The Glass Fields", "give": "emberglass", "per": 2, "hazard": 10, "depth": 5, "danger": "Glass rain"},
+ "mine_salt": {"planet": "regret", "kind": "mine", "name": "Polar Salt Shelf", "give": "coldsalt", "per": 2, "hazard": 9, "depth": 5, "danger": "Icequake"},
+ "mine_ferrite2": {"planet": "regret", "kind": "mine", "name": "Old Meteor", "give": "ferrite", "per": 2, "hazard": 7, "depth": 5, "danger": "Cave-in"},
+ "land_lull": {"planet": "lull", "kind": "land", "name": "The Eleven-Minute Signal", "map": "lull_moor", "spawn": "start"}
+}}

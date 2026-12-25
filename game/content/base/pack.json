@@ -1,0 +1,3 @@
+{"id": "base", "name": "Opening Night", "version": "0.1.0",
+ "files": ["classes.json", "skills.json", "items.json", "enemies.json", "encounters.json", "crew.json", "space.json", "ship.json", "dialogue.json", "quests.json"],
+ "maps": ["understudy.json", "lull_moor.json", "lull_vault.json"]}

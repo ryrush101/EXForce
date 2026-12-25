@@ -1,0 +1,57 @@
+{"skills": {
+ "attack": {"name": "Attack", "cost": 2, "kind": "attack", "weapon": true, "target": "enemy", "desc": "Use your equipped weapon."},
+ "guard": {"name": "Take Cover", "cost": 1, "kind": "buff", "target": "self", "status": {"guard": 1}, "anim": "guard", "ends": true, "desc": "Halve damage until your next turn. Ends your turn."},
+ "shift": {"name": "Change Row", "cost": 1, "kind": "move", "target": "self", "desc": "Move between the front and back rows. Back row is +2 harder to hit, and melee can't reach it while someone holds the front."},
+
+ "breach_slam": {"name": "Breach Slam", "cost": 2, "kind": "attack", "attr": "grit", "dice": "1d10", "type": "kinetic", "reach": "melee", "shield": 2, "delay": 10, "target": "enemy", "anim": "swing", "fx": "slam", "desc": "A door-opening blow. Strips an extra shield point from weak targets."},
+ "hold_line": {"name": "Hold the Line", "cost": 1, "kind": "buff", "target": "self", "status": {"guard": 1, "taunt": 1}, "anim": "guard", "fx": "ward", "desc": "Take cover and dare everyone to hit you instead."},
+ "door_toss": {"name": "Door Toss", "cost": 3, "kind": "attack", "attr": "grit", "dice": "1d8", "type": "kinetic", "reach": "ranged", "shield": 1, "target": "enemies", "anim": "throw", "fx": "shards", "level": 2, "desc": "Throw a door at everyone. Nobody asks where you got the door."},
+ "knee_first": {"name": "Knee First", "cost": 3, "kind": "attack", "attr": "grit", "dice": "2d10", "type": "kinetic", "reach": "melee", "shield": 1, "delay": 25, "target": "enemy", "anim": "swing", "fx": "slam", "level": 2, "desc": "A flying charge that knocks the target back on the timeline."},
+ "second_wind": {"name": "Second Wind", "cost": 1, "kind": "heal", "attr": "grit", "dice": "2d6", "target": "self", "anim": "raise", "fx": "heal", "level": 2, "uses": 2, "desc": "Remember you have bills to pay. Twice per fight."},
+ "thick_skull": {"name": "Thick Skull", "kind": "passive", "passive": {"hp": 10}, "desc": "+10 maximum health."},
+
+ "aimed_shot": {"name": "Aimed Shot", "cost": 3, "kind": "attack", "attr": "aim", "acc": 3, "dice": "2d8", "type": "kinetic", "reach": "ranged", "shield": 1, "target": "enemy", "anim": "shoot", "fx": "tracer", "desc": "+3 to hit. Breathe out first."},
+ "interrupt": {"name": "Interrupt", "cost": 2, "kind": "attack", "attr": "aim", "dice": "1d6", "type": "kinetic", "reach": "ranged", "shield": 1, "delay": 35, "target": "enemy", "anim": "shoot", "fx": "tracer", "desc": "Shoot the thing they're about to use. Pushes them far down the timeline."},
+ "mark": {"name": "Mark Target", "cost": 1, "kind": "debuff", "target": "enemy", "status": {"marked": 2}, "anim": "raise", "fx": "mark", "desc": "Everyone gets +3 to hit the target for two of its turns."},
+ "sour_note": {"name": "Sour Note", "cost": 2, "kind": "attack", "attr": "aim", "dice": "2d6", "type": "sonic", "reach": "ranged", "shield": 1, "target": "enemy", "anim": "shoot", "fx": "sonic", "level": 2, "desc": "A round that hums the wrong key. Sonic damage."},
+ "ricochet": {"name": "Ricochet", "cost": 3, "kind": "attack", "attr": "aim", "dice": "1d8", "type": "kinetic", "reach": "ranged", "shield": 1, "target": "enemies", "anim": "shoot", "fx": "tracer", "level": 2, "desc": "One bullet, everyone's problem."},
+ "steady_hands": {"name": "Steady Hands", "kind": "passive", "passive": {"hit": 1}, "desc": "+1 to hit with everything."},
+
+ "kevin": {"name": "Deploy Kevin", "cost": 2, "kind": "buff", "target": "self", "status": {"turret": 3}, "anim": "throw", "fx": "ward", "desc": "Kevin the turret shoots a random enemy (1d8 kinetic) at the start of your next three turns."},
+ "arc_burst": {"name": "Arc Burst", "cost": 2, "kind": "attack", "attr": "wits", "dice": "2d6", "type": "arc", "reach": "ranged", "shield": 1, "target": "enemy", "anim": "shoot", "fx": "arc", "desc": "Overcharge the welder. Arc damage."},
+ "patch_up": {"name": "Patch Up", "cost": 2, "kind": "heal", "attr": "wits", "dice": "2d6", "target": "ally", "anim": "cast", "fx": "heal", "desc": "Fix a person like you'd fix a pump."},
+ "hot_torch": {"name": "Hot Torch", "cost": 2, "kind": "attack", "attr": "wits", "dice": "1d10", "type": "heat", "reach": "melee", "shield": 1, "status": {"burn": 2}, "target": "enemy", "anim": "swing", "fx": "fire", "level": 2, "desc": "Heat damage, plus two turns of burning."},
+ "sabotage": {"name": "Sabotage", "cost": 2, "kind": "debuff", "attr": "wits", "target": "enemy", "status": {"weak": 2}, "delay": 20, "anim": "cast", "fx": "arc", "level": 2, "desc": "The target deals half damage for two turns and is pushed back on the timeline."},
+ "spare_fuses": {"name": "Spare Fuses", "kind": "passive", "passive": {"damage": 1, "hp": 4}, "desc": "+1 damage and +4 maximum health."},
+
+ "bao_swing": {"name": "Resonant Swing", "cost": 3, "kind": "attack", "attr": "grit", "dice": "2d8", "type": "sonic", "reach": "melee", "shield": 2, "delay": 10, "target": "enemy", "anim": "swing", "fx": "sonic", "desc": "The maul rings like a dropped cathedral. Sonic damage."},
+ "bread": {"name": "Emergency Bread", "cost": 2, "kind": "heal", "attr": "charm", "dice": "1d6", "target": "allies", "anim": "throw", "fx": "heal", "uses": 2, "desc": "Bao has bread. Bao always has bread. Heals everyone, twice per fight."},
+
+ "acid_flask": {"name": "Acid Flask", "cost": 2, "kind": "attack", "attr": "wits", "dice": "2d4", "type": "corrosive", "reach": "ranged", "shield": 1, "status": {"corroded": 2}, "target": "enemy", "anim": "throw", "fx": "acid", "desc": "Corrosive damage, and the target is 2 easier to hit."},
+ "unstable_idea": {"name": "Unstable Idea", "cost": 3, "kind": "attack", "attr": "wits", "acc": -2, "dice": "3d8", "type": "random", "reach": "ranged", "shield": 1, "target": "enemy", "anim": "cast", "fx": "wild", "desc": "Big damage of a random type at -2 to hit. Wren calls this method."},
+ "arc_theory": {"name": "Arc Theory", "cost": 2, "kind": "attack", "attr": "wits", "dice": "2d6", "type": "arc", "reach": "ranged", "shield": 1, "target": "enemy", "anim": "cast", "fx": "arc", "level": 2, "desc": "In theory, lightning. In practice, also lightning."},
+
+ "stitch": {"name": "Stitch", "cost": 2, "kind": "heal", "attr": "charm", "dice": "2d8", "target": "ally", "anim": "cast", "fx": "heal", "desc": "Close the wound, distract the patient."},
+ "stim": {"name": "Stim", "cost": 1, "kind": "buff", "target": "ally", "status": {"haste": 1}, "anim": "throw", "fx": "ward", "uses": 2, "desc": "An ally acts much sooner and gets +1 action point. Twice per fight."},
+ "smelling_salts": {"name": "Smelling Salts", "cost": 3, "kind": "revive", "dice": "2d8", "attr": "charm", "target": "fallen", "anim": "cast", "fx": "heal", "level": 2, "desc": "Get a fallen ally back on their feet."},
+ "bad_news": {"name": "Bad News", "cost": 2, "kind": "debuff", "target": "enemies", "status": {"weak": 1}, "anim": "raise", "fx": "sonic", "level": 2, "desc": "Idris reads out everyone's test results. Enemies deal half damage for a turn."},
+
+ "demolition": {"name": "Unscheduled Demolition", "kind": "attack", "showstopper": true, "attr": "grit", "sure": true, "dice": "4d8", "type": "kinetic", "reach": "ranged", "shield": 3, "delay": 20, "target": "enemies", "anim": "swing", "fx": "quake", "desc": "Showstopper: bring the house down on every enemy."},
+ "solo": {"name": "One Note Solo", "kind": "attack", "showstopper": true, "attr": "aim", "sure": true, "dice": "7d8", "type": "sonic", "reach": "ranged", "shield": 4, "delay": 30, "target": "enemy", "anim": "shoot", "fx": "beam", "desc": "Showstopper: a single perfect shot."},
+ "big_night": {"name": "Kevin's Big Night", "kind": "attack", "showstopper": true, "attr": "wits", "sure": true, "dice": "4d8", "type": "arc", "reach": "ranged", "shield": 3, "target": "enemies", "anim": "raise", "fx": "storm", "desc": "Showstopper: Kevin has friends. Kevin has so many friends."},
+ "whole_loaf": {"name": "The Whole Loaf", "kind": "heal", "showstopper": true, "attr": "charm", "dice": "4d8", "target": "allies", "status": {"guard": 1}, "anim": "raise", "fx": "heal", "desc": "Showstopper: heal and shield everyone."},
+ "peer_review": {"name": "Peer Review", "kind": "attack", "showstopper": true, "attr": "wits", "sure": true, "dice": "5d6", "type": "random", "reach": "ranged", "shield": 3, "status": {"corroded": 2}, "target": "enemies", "anim": "cast", "fx": "wild", "desc": "Showstopper: every enemy's flaws, discussed at length."},
+ "house_call": {"name": "House Call", "kind": "heal", "showstopper": true, "attr": "charm", "dice": "5d8", "target": "allies", "revives": true, "anim": "raise", "fx": "heal", "desc": "Showstopper: revive and heal the whole party."},
+
+ "staple": {"name": "Staple Volley", "cost": 2, "kind": "attack", "dice": "1d6", "type": "kinetic", "reach": "ranged", "target": "enemy", "anim": "shoot", "fx": "staples", "weight": 3},
+ "final_notice": {"name": "Final Notice", "cost": 2, "kind": "attack", "dice": "1d4", "type": "corrosive", "reach": "ranged", "status": {"weak": 1}, "target": "enemy", "anim": "throw", "fx": "paper", "weight": 1},
+ "stamp": {"name": "Rubber Stamp", "cost": 2, "kind": "attack", "dice": "1d10", "type": "kinetic", "reach": "melee", "delay": 10, "target": "enemy", "anim": "swing", "fx": "slam", "weight": 3},
+ "garnish": {"name": "Garnish Wages", "cost": 2, "kind": "attack", "dice": "1d6", "type": "sonic", "reach": "ranged", "drain": 15, "target": "enemy", "anim": "cast", "fx": "sonic", "weight": 1},
+ "bolt": {"name": "Collection Bolt", "cost": 2, "kind": "attack", "dice": "1d10", "type": "arc", "reach": "ranged", "target": "enemy", "anim": "cast", "fx": "arc", "weight": 3},
+ "gust": {"name": "Change of Weather", "cost": 3, "kind": "attack", "dice": "1d4", "type": "sonic", "reach": "ranged", "target": "enemies", "anim": "raise", "fx": "gust", "weight": 1},
+ "underwrite": {"name": "Underwrite", "cost": 2, "kind": "reshield", "target": "ally", "anim": "cast", "fx": "ward", "weight": 1},
+ "gavel": {"name": "Gavel", "cost": 2, "kind": "attack", "dice": "2d6", "type": "kinetic", "reach": "melee", "delay": 15, "target": "enemy", "anim": "swing", "fx": "slam", "weight": 3},
+ "audit": {"name": "Full Audit", "cost": 3, "kind": "attack", "dice": "1d6", "type": "arc", "reach": "ranged", "target": "enemies", "anim": "raise", "fx": "storm", "weight": 2},
+ "overruled": {"name": "Overruled", "cost": 2, "kind": "attack", "dice": "1d8", "type": "sonic", "reach": "ranged", "delay": 30, "target": "enemy", "anim": "cast", "fx": "sonic", "weight": 2},
+ "witnesses": {"name": "Call Witnesses", "cost": 3, "kind": "summon", "summon": "drone", "count": 2, "target": "self", "anim": "raise", "fx": "ward", "weight": 0}
+}}

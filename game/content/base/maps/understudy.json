@@ -1,0 +1,669 @@
+{
+ "name": "The Understudy",
+ "theme": "ship",
+ "music": "ship",
+ "ambient": "5c6a94",
+ "entities": [
+  {
+   "type": "prop",
+   "x": 18,
+   "y": 3,
+   "sprite": "helm",
+   "talk": [
+    [
+     "",
+     "helm"
+    ]
+   ],
+   "light": "7fe0ff",
+   "w": 3,
+   "label": "Helm"
+  },
+  {
+   "type": "prop",
+   "x": 14,
+   "y": 3,
+   "sprite": "console",
+   "light": "7fe0ff"
+  },
+  {
+   "type": "prop",
+   "x": 22,
+   "y": 3,
+   "sprite": "console",
+   "light": "ffb060"
+  },
+  {
+   "type": "prop",
+   "x": 18,
+   "y": 5,
+   "sprite": "chair"
+  },
+  {
+   "type": "prop",
+   "x": 15,
+   "y": 5,
+   "sprite": "chair"
+  },
+  {
+   "type": "prop",
+   "x": 21,
+   "y": 5,
+   "sprite": "chair"
+  },
+  {
+   "type": "prop",
+   "x": 16,
+   "y": 2,
+   "sprite": "plaque",
+   "talk": [
+    [
+     "",
+     "plaque"
+    ]
+   ],
+   "solid": false,
+   "wall": true,
+   "label": "Plaque"
+  },
+  {
+   "type": "npc",
+   "x": 16,
+   "y": 6,
+   "sprite": "thackeray",
+   "id": "thackeray",
+   "if": "!captain_gone",
+   "talk": [
+    [
+     "",
+     "intro_2"
+    ]
+   ],
+   "face": 0
+  },
+  {
+   "type": "npc",
+   "x": 20,
+   "y": 6,
+   "sprite": "ottoline",
+   "id": "ottoline",
+   "talk": [
+    [
+     "",
+     "ottoline_1"
+    ]
+   ],
+   "light": "ffe2a8",
+   "label": "Ottoline"
+  },
+  {
+   "type": "prop",
+   "x": 5,
+   "y": 11,
+   "sprite": "bench",
+   "light": "d08bff",
+   "w": 2
+  },
+  {
+   "type": "prop",
+   "x": 8,
+   "y": 11,
+   "sprite": "bench",
+   "light": "b0ff6a",
+   "w": 2
+  },
+  {
+   "type": "prop",
+   "x": 12,
+   "y": 11,
+   "sprite": "tank",
+   "light": "8fd8ff"
+  },
+  {
+   "type": "prop",
+   "x": 13,
+   "y": 11,
+   "sprite": "tank",
+   "light": "8fd8ff"
+  },
+  {
+   "type": "prop",
+   "x": 4,
+   "y": 15,
+   "sprite": "shelf"
+  },
+  {
+   "type": "prop",
+   "x": 13,
+   "y": 16,
+   "sprite": "crate"
+  },
+  {
+   "type": "npc",
+   "x": 8,
+   "y": 13,
+   "sprite": "wren",
+   "id": "wren",
+   "label": "Dr. Kowalczyk",
+   "talk": [
+    [
+     "won",
+     "wren_3"
+    ],
+    [
+     "studied",
+     "wren_2"
+    ],
+    [
+     "has_alloy",
+     "wren_study"
+    ],
+    [
+     "quest:survey:3",
+     "wren_wait"
+    ],
+    [
+     "",
+     "wren_1"
+    ]
+   ]
+  },
+  {
+   "type": "prop",
+   "x": 23,
+   "y": 11,
+   "sprite": "oven",
+   "light": "ff9a4a",
+   "talk": [
+    [
+     "",
+     "oven"
+    ]
+   ],
+   "w": 2,
+   "label": "Oven"
+  },
+  {
+   "type": "prop",
+   "x": 26,
+   "y": 11,
+   "sprite": "counter",
+   "w": 2
+  },
+  {
+   "type": "prop",
+   "x": 28,
+   "y": 11,
+   "sprite": "counter",
+   "w": 2
+  },
+  {
+   "type": "prop",
+   "x": 27,
+   "y": 14,
+   "sprite": "table",
+   "w": 2
+  },
+  {
+   "type": "prop",
+   "x": 26,
+   "y": 15,
+   "sprite": "stool"
+  },
+  {
+   "type": "prop",
+   "x": 30,
+   "y": 14,
+   "sprite": "stool"
+  },
+  {
+   "type": "prop",
+   "x": 32,
+   "y": 11,
+   "sprite": "plant"
+  },
+  {
+   "type": "prop",
+   "x": 32,
+   "y": 16,
+   "sprite": "plant"
+  },
+  {
+   "type": "npc",
+   "x": 25,
+   "y": 13,
+   "sprite": "bao",
+   "id": "bao",
+   "label": "Sergeant Adeyemi",
+   "talk": [
+    [
+     "won",
+     "bao_3"
+    ],
+    [
+     "has_alloy",
+     "bao_2"
+    ],
+    [
+     "",
+     "bao_1"
+    ]
+   ]
+  },
+  {
+   "type": "npc",
+   "x": 30,
+   "y": 22,
+   "sprite": "idris",
+   "id": "idris",
+   "label": "Idris Vane",
+   "talk": [
+    [
+     "won",
+     "idris_3"
+    ],
+    [
+     "",
+     "idris_1"
+    ]
+   ]
+  },
+  {
+   "type": "prop",
+   "x": 24,
+   "y": 20,
+   "sprite": "bunk",
+   "talk": [
+    [
+     "",
+     "bunk"
+    ]
+   ],
+   "label": "Your bunk",
+   "w": 2
+  },
+  {
+   "type": "prop",
+   "x": 27,
+   "y": 20,
+   "sprite": "bunk",
+   "w": 2
+  },
+  {
+   "type": "prop",
+   "x": 30,
+   "y": 20,
+   "sprite": "bunk",
+   "w": 2
+  },
+  {
+   "type": "prop",
+   "x": 32,
+   "y": 20,
+   "sprite": "locker"
+  },
+  {
+   "type": "prop",
+   "x": 22,
+   "y": 20,
+   "sprite": "locker_glow",
+   "talk": [
+    [
+     "",
+     "locker"
+    ]
+   ],
+   "label": "Locker",
+   "if": "!locker_open"
+  },
+  {
+   "type": "prop",
+   "x": 22,
+   "y": 20,
+   "sprite": "locker",
+   "if": "locker_open"
+  },
+  {
+   "type": "prop",
+   "x": 32,
+   "y": 24,
+   "sprite": "lamp",
+   "light": "ffc890"
+  },
+  {
+   "type": "prop",
+   "x": 9,
+   "y": 19,
+   "sprite": "chalk",
+   "solid": false,
+   "wall": true,
+   "if": "!rooms_built"
+  },
+  {
+   "type": "zone",
+   "x": 8,
+   "y": 22,
+   "id": "bay",
+   "talk": [
+    [
+     "",
+     "bay"
+    ]
+   ],
+   "label": "Empty bay",
+   "if": "!rooms_built"
+  },
+  {
+   "type": "prop",
+   "x": 4,
+   "y": 24,
+   "sprite": "crate",
+   "if": "!rooms_built"
+  },
+  {
+   "type": "prop",
+   "x": 14,
+   "y": 20,
+   "sprite": "crate",
+   "if": "!rooms_built"
+  },
+  {
+   "type": "prop",
+   "x": 9,
+   "y": 22,
+   "sprite": "anvil",
+   "light": "ff9a4a",
+   "talk": [
+    [
+     "",
+     "room_workshop"
+    ]
+   ],
+   "label": "Workshop",
+   "if": "room:workshop"
+  },
+  {
+   "type": "prop",
+   "x": 6,
+   "y": 20,
+   "sprite": "forge",
+   "light": "ff7a3a",
+   "w": 2,
+   "if": "room:workshop"
+  },
+  {
+   "type": "prop",
+   "x": 12,
+   "y": 20,
+   "sprite": "rack",
+   "w": 2,
+   "if": "room:workshop"
+  },
+  {
+   "type": "prop",
+   "x": 9,
+   "y": 20,
+   "sprite": "bench",
+   "light": "ffb060",
+   "w": 2,
+   "if": "room:workshop"
+  },
+  {
+   "type": "prop",
+   "x": 6,
+   "y": 21,
+   "sprite": "bed",
+   "talk": [
+    [
+     "",
+     "room_infirmary"
+    ]
+   ],
+   "label": "Infirmary",
+   "light": "8fe0d8",
+   "w": 2,
+   "if": "room:infirmary"
+  },
+  {
+   "type": "prop",
+   "x": 9,
+   "y": 21,
+   "sprite": "bed",
+   "w": 2,
+   "if": "room:infirmary"
+  },
+  {
+   "type": "prop",
+   "x": 13,
+   "y": 20,
+   "sprite": "tank",
+   "light": "8fe0d8",
+   "if": "room:infirmary"
+  },
+  {
+   "type": "prop",
+   "x": 4,
+   "y": 20,
+   "sprite": "shelf",
+   "if": "room:infirmary"
+  },
+  {
+   "type": "prop",
+   "x": 14,
+   "y": 24,
+   "sprite": "plant",
+   "if": "room:infirmary"
+  },
+  {
+   "type": "prop",
+   "x": 11,
+   "y": 27,
+   "sprite": "lamp",
+   "light": "ffb070"
+  },
+  {
+   "type": "prop",
+   "x": 25,
+   "y": 27,
+   "sprite": "lamp",
+   "light": "ffb070"
+  },
+  {
+   "type": "prop",
+   "x": 11,
+   "y": 32,
+   "sprite": "crate"
+  },
+  {
+   "type": "prop",
+   "x": 12,
+   "y": 33,
+   "sprite": "crate"
+  },
+  {
+   "type": "prop",
+   "x": 11,
+   "y": 33,
+   "sprite": "crate"
+  },
+  {
+   "type": "prop",
+   "x": 25,
+   "y": 32,
+   "sprite": "crate"
+  },
+  {
+   "type": "prop",
+   "x": 25,
+   "y": 33,
+   "sprite": "crate"
+  },
+  {
+   "type": "prop",
+   "x": 24,
+   "y": 33,
+   "sprite": "barrel"
+  },
+  {
+   "type": "prop",
+   "x": 26,
+   "y": 30,
+   "sprite": "barrel"
+  },
+  {
+   "type": "prop",
+   "x": 23,
+   "y": 27,
+   "sprite": "console",
+   "light": "ffc65a",
+   "talk": [
+    [
+     "",
+     "rehearsal"
+    ]
+   ],
+   "label": "Rehearsal console",
+   "if": "!boarded"
+  },
+  {
+   "type": "prop",
+   "x": 23,
+   "y": 27,
+   "sprite": "console",
+   "light": "ffc65a",
+   "talk": [
+    [
+     "",
+     "rehearsal"
+    ]
+   ],
+   "label": "Rehearsal console",
+   "if": "won"
+  },
+  {
+   "type": "prop",
+   "x": 13,
+   "y": 8,
+   "sprite": "lamp",
+   "light": "7fb0ff"
+  },
+  {
+   "type": "prop",
+   "x": 23,
+   "y": 8,
+   "sprite": "lamp",
+   "light": "7fb0ff"
+  },
+  {
+   "type": "enemy",
+   "x": 15,
+   "y": 29,
+   "id": "cargo_drones",
+   "encounter": "cargo_drones",
+   "sprite": "drone",
+   "path": [
+    [
+     15,
+     29
+    ],
+    [
+     13,
+     31
+    ],
+    [
+     21,
+     31
+    ],
+    [
+     21,
+     29
+    ]
+   ],
+   "if": [
+    "boarded",
+    "!won"
+   ]
+  },
+  {
+   "type": "boss",
+   "x": 18,
+   "y": 31,
+   "sprite": "adjudicator",
+   "id": "boss",
+   "talk": [
+    [
+     "",
+     "boss_before"
+    ]
+   ],
+   "label": "Adjudicator",
+   "light": "d08bff",
+   "if": [
+    "boarded",
+    "!won"
+   ]
+  }
+ ],
+ "spawns": {
+  "start": [
+   18,
+   7
+  ],
+  "airlock": [
+   18,
+   24
+  ],
+  "helm": [
+   18,
+   5
+  ],
+  "bay": [
+   13,
+   23
+  ]
+ },
+ "on_enter": [
+  [
+   "!captain_gone",
+   "intro"
+  ]
+ ],
+ "rows": [
+  "                                     ",
+  "            #############            ",
+  "            #############            ",
+  "            #...........#            ",
+  "            #...........#            ",
+  "            #...........#            ",
+  "            #...........#            ",
+  "            #...........#            ",
+  "            #...........#            ",
+  "   ##############,,,##############   ",
+  "   ##############,,,##############   ",
+  "   #lllllllllll##,,,##___________#   ",
+  "   #lllllllllll##,,,##___________#   ",
+  "   #lllllllllll,,,,,,,___________#   ",
+  "   #lllllllllll,,,,,,,___________#   ",
+  "   #lllllllllll##,,,##___________#   ",
+  "   #lllllllllll##,,,##___________#   ",
+  "   ##############,,,##############   ",
+  "   ##############,,,##############   ",
+  "   ##############,,,##############   ",
+  "   #bbbbbbbbbbb##,,,##___________#   ",
+  "   #bbbbbbbbbbb##,,,##___________#   ",
+  "   #bbbbbbbbbbb,,,,,,,___________#   ",
+  "   #bbbbbbbbbbb,,,,,,,___________#   ",
+  "   #bbbbbbbbbbb##,,,##___________#   ",
+  "   ##############,,,##############   ",
+  "         ########,,,########         ",
+  "         #=================#         ",
+  "         #=================#         ",
+  "         #=================#         ",
+  "         #=================#         ",
+  "         #=================#         ",
+  "         #=================#         ",
+  "         #=================#         ",
+  "         ###################         ",
+  "                                     "
+ ]
+}

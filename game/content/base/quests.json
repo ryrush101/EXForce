@@ -1,0 +1,27 @@
+{"quests": {
+ "survey": {"name": "Hold the Clipboard", "done": 6, "xp": 60, "stages": {
+   "1": "Captain Thackeray left you a clipboard and a survey order. Take the helm on the bridge.",
+   "2": "Scan the three planets in the Halfpenny system from orbit: Scald, Bixby's Regret and Lull.",
+   "3": "Lull is hiding something. Land an away team and find the source of the signal.",
+   "4": "Bring the humming alloy back and study it in the lab.",
+   "5": "Something has docked with the ship. Get to the cargo hold.",
+   "6": "You held the clipboard."}},
+ "room": {"name": "Room to Grow", "done": 3, "xp": 40, "stages": {
+   "1": "Mine ferrite and other materials from Scald and Bixby's Regret. The Understudy has an empty bay.",
+   "2": "Use what you learned in the lab to build a room at the empty bay.",
+   "3": "The Understudy has a new room."}},
+ "box_seven": {"name": "Box Seven", "done": 2, "xp": 50, "stages": {
+   "1": "There is a sealed side door in the vault on Lull. Find a way through it.",
+   "2": "Somebody left opera glasses in an alien vault. Ottoline would rather not discuss it."}}
+},
+"log": {
+ "scald": {"name": "Scald", "xp": 15, "text": "A volcanic world with weather made of glass. The survey form has a box for 'pleasant'. You left it empty."},
+ "regret": {"name": "Bixby's Regret", "xp": 15, "text": "An ice world, named by a surveyor called Bixby who licked it."},
+ "lull": {"name": "Lull", "xp": 15, "text": "Fog, moss and no wind. It isn't silent so much as listening."},
+ "lights": {"name": "The Slow Lights", "xp": 20, "text": "Lights under the ice of Bixby's Regret, drifting in step. They paused when you did. Then one of them bowed."},
+ "glass_rain": {"name": "Glass Rain", "xp": 20, "text": "On Scald's night side, glass falls as slow orange rain. Idris opened a window to hear it. Everyone has asked Idris not to do that again."},
+ "vault": {"name": "The Tide Vault", "xp": 25, "text": "Someone built a room to hold a tide still. It isn't a tomb or a treasury. It's a stopped clock, and it has been stopped on purpose."},
+ "box_seven": {"name": "Box Seven", "xp": 25, "text": "Velvet seat, brass rail, a view of a blank alien wall. An opera box from Ottoline's old house, sixty light-years from where it should be."},
+ "resonite": {"name": "Resonite", "xp": 25, "text": "An alloy that hums along with the tides. Lately it has been going flat."},
+ "hask": {"name": "The Hask", "xp": 10, "text": "Storms that learned bookkeeping. They live in ceramic bells because weather is bad at staying in one place."}
+}}

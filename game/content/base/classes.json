@@ -1,0 +1,25 @@
+{"classes": {
+ "breacher": {"name": "Breacher", "playable": true, "hp": 30, "speed": 3, "bonus": {"grit": 2, "nerve": 1}, "weapon": "ram_hammer", "rig": "hammer",
+  "blurb": "Goes through doors, walls and arguments. Holds the front row and cracks shields.", "start": ["breach_slam"], "tree": ["breach_slam", "hold_line", "door_toss", "knee_first", "second_wind", "thick_skull"], "showstopper": "demolition", "field": "force"},
+ "marksman": {"name": "Marksman", "playable": true, "hp": 23, "speed": 6, "bonus": {"aim": 2, "wits": 1}, "weapon": "long_rifle", "rig": "rifle",
+  "blurb": "Solves problems from a different postcode. Interrupts enemies before they get a turn.", "start": ["aimed_shot"], "tree": ["aimed_shot", "interrupt", "mark", "sour_note", "ricochet", "steady_hands"], "showstopper": "solo", "field": "spot"},
+ "fixer": {"name": "Fixer", "playable": true, "hp": 25, "speed": 4, "bonus": {"wits": 2, "grit": 1}, "weapon": "arc_welder", "rig": "arc",
+  "blurb": "Repairs what matters and un-repairs what shoots back. Builds a turret called Kevin.", "start": ["kevin"], "tree": ["kevin", "arc_burst", "patch_up", "hot_torch", "sabotage", "spare_fuses"], "showstopper": "big_night", "field": "hack"},
+ "crackpot": {"name": "Crackpot", "playable": false, "hp": 22, "speed": 5, "bonus": {"wits": 2, "nerve": 1}, "weapon": "beaker_gun", "rig": "beaker",
+  "blurb": "Risky experimental science.", "start": ["acid_flask", "unstable_idea"], "tree": ["acid_flask", "unstable_idea", "arc_theory", "steady_hands"], "showstopper": "peer_review", "field": "science"},
+ "corpsman": {"name": "Corpsman", "playable": false, "hp": 24, "speed": 5, "bonus": {"wits": 1, "charm": 2}, "weapon": "injector", "rig": "kit",
+  "blurb": "Heals, revives and delivers terrible news cheerfully.", "start": ["stitch", "stim"], "tree": ["stitch", "stim", "smelling_salts", "bad_news"], "showstopper": "house_call", "field": "medicine"}
+},
+"backgrounds": {
+ "clerk": {"name": "Career Clerk", "attr": "wits", "blurb": "You have never lost a form. You have hidden several.", "perk": "+1 Wits. Starts with 60 extra credits."},
+ "hauler": {"name": "Dock Hauler", "attr": "grit", "blurb": "You lift with your knees and complain with your whole chest.", "perk": "+1 Grit. Starts with two loaves of ration bread."},
+ "understudy": {"name": "Failed Actor", "attr": "charm", "blurb": "One season, two lines, no reviews. Ottoline has opinions.", "perk": "+1 Charm. Fights start with 20 Spotlight."},
+ "surveyor": {"name": "Survey Brat", "attr": "aim", "blurb": "You grew up on chart ships and can smell a mineral vein.", "perk": "+1 Aim. +2 on every scan roll."}
+},
+"attributes": {
+ "grit": {"name": "Grit", "desc": "Health, melee attacks and mining rolls"},
+ "aim": {"name": "Aim", "desc": "Ranged attacks and spotting things"},
+ "wits": {"name": "Wits", "desc": "Science, repairs, scans and gadgets"},
+ "nerve": {"name": "Nerve", "desc": "Defense and staying calm on bad planets"},
+ "charm": {"name": "Charm", "desc": "Persuasion, healing and bluffing"}
+}}

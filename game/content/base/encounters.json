@@ -1,0 +1,9 @@
+{"encounters": {
+ "moor_drones": {"enemies": ["drone", "drone"], "stage": "moor", "credits": 20, "loot": ["patch_kit"], "tutorial": true},
+ "moor_bailiff": {"enemies": ["bailiff", "drone"], "stage": "moor", "credits": 30, "loot": ["coolant_can"]},
+ "vault_squall": {"enemies": ["bailiff", "squall"], "stage": "vault", "credits": 35, "loot": ["patch_kit", "lucky_stamp"]},
+ "vault_patrol": {"enemies": ["drone", "squall", "drone"], "stage": "vault", "credits": 40, "loot": ["jolt", "loud_boots"]},
+ "vault_guard": {"enemies": ["bailiff", "bailiff", "squall"], "stage": "vault", "credits": 50, "loot": ["ration_loaf"]},
+ "cargo_drones": {"enemies": ["drone", "bailiff", "drone"], "stage": "hold", "credits": 40, "loot": ["patch_kit"]},
+ "boss": {"enemies": ["adjudicator", "drone"], "stage": "hold", "boss": true, "music": "boss", "credits": 150, "loot": []}
+}}

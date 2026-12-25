@@ -1,0 +1,31 @@
+{"items": {
+ "ram_hammer": {"name": "Dock Ram", "slot": "weapon", "class": "breacher", "dice": "1d8", "type": "kinetic", "reach": "melee", "attr": "grit", "hit": 1, "anim": "swing", "fx": "slam", "rarity": 0, "desc": "Standard Issue. Opens crates and conversations."},
+ "long_rifle": {"name": "Survey Rifle", "slot": "weapon", "class": "marksman", "dice": "1d8", "type": "kinetic", "reach": "ranged", "attr": "aim", "hit": 1, "anim": "shoot", "fx": "tracer", "rarity": 0, "desc": "Standard Issue. The scope still has a price tag on it."},
+ "arc_welder": {"name": "Arc Welder", "slot": "weapon", "class": "fixer", "dice": "1d8", "type": "arc", "reach": "ranged", "attr": "wits", "hit": 1, "anim": "shoot", "fx": "arc", "rarity": 0, "desc": "Standard Issue. The warranty excludes this."},
+ "maul": {"name": "Tuning Maul", "slot": "weapon", "class": "bao", "dice": "1d8", "type": "sonic", "reach": "melee", "attr": "grit", "hit": 1, "anim": "swing", "fx": "sonic", "rarity": 1, "desc": "Bao tuned it to B flat. It calms them down."},
+ "beaker_gun": {"name": "Grant Money", "slot": "weapon", "class": "crackpot", "dice": "1d6", "type": "heat", "reach": "ranged", "attr": "wits", "hit": 1, "anim": "shoot", "fx": "fire", "rarity": 1, "desc": "Wren spent three institutes' funding on this. Heat damage."},
+ "injector": {"name": "Field Injector", "slot": "weapon", "class": "corpsman", "dice": "1d6", "type": "corrosive", "reach": "ranged", "attr": "charm", "hit": 2, "anim": "shoot", "fx": "acid", "rarity": 0, "desc": "Heals friends. Set the dial the other way for not-friends."},
+ "bellbreaker": {"name": "Bellbreaker", "slot": "weapon", "class": "breacher", "dice": "1d10", "type": "sonic", "reach": "melee", "attr": "grit", "hit": 2, "anim": "swing", "fx": "sonic", "rarity": 3, "desc": "Prototype. The alien alloy hums when Hask are near. Sonic damage."},
+ "quiet_long": {"name": "The Quiet Word", "slot": "weapon", "class": "marksman", "dice": "1d10", "type": "sonic", "reach": "ranged", "attr": "aim", "hit": 2, "anim": "shoot", "fx": "sonic", "rarity": 3, "desc": "Prototype. It fires the silence after a loud noise. Sonic damage."},
+ "tide_torch": {"name": "Tide Torch", "slot": "weapon", "class": "fixer", "dice": "1d10", "type": "heat", "reach": "ranged", "attr": "wits", "hit": 2, "anim": "shoot", "fx": "fire", "rarity": 3, "desc": "Prototype. Burns whichever way the tide is going. Heat damage."},
+ "vest": {"name": "Issued Vest", "slot": "armor", "def": 1, "rarity": 0, "desc": "Standard Issue. +1 Defense and a pocket."},
+ "coat": {"name": "Lab Coat", "slot": "armor", "def": 1, "rarity": 0, "desc": "+1 Defense against criticism."},
+ "bark_plate": {"name": "Velmoor Barkplate", "slot": "armor", "def": 2, "hp": 6, "rarity": 2, "desc": "Custom. +2 Defense, +6 health. Smells like a good forest."},
+ "cold_weave": {"name": "Coldsalt Weave", "slot": "armor", "def": 3, "rarity": 2, "desc": "Custom. +3 Defense. Never sit on a warm chair in it."},
+ "spotter_drone": {"name": "Spotter Drone", "slot": "gadget", "hit": 1, "rarity": 1, "desc": "+1 to hit. It says 'left a bit'."},
+ "loud_boots": {"name": "Loud Boots", "slot": "gadget", "speed": 2, "rarity": 1, "desc": "+2 Speed. Stealth was never an option."},
+ "opera_glasses": {"name": "Opera Glasses", "slot": "charm", "hit": 1, "damage": 1, "rarity": 4, "desc": "One of a Kind. +1 to hit and damage. Engraved: BOX SEVEN. Ottoline went quiet when she saw them."},
+ "lucky_stamp": {"name": "Lucky Stamp", "slot": "charm", "damage": 2, "rarity": 2, "desc": "Custom. +2 damage. It says APPROVED."},
+ "singing_ice": {"name": "Singing Ice", "slot": "charm", "hp": 8, "rarity": 3, "desc": "Prototype. +8 health. Hums harmony if you start a tune."},
+ "patch_kit": {"name": "Patch Kit", "slot": "use", "kind": "heal", "dice": "2d8", "bonus": 4, "target": "ally", "anim": "throw", "fx": "heal", "price": 20, "desc": "Heals 2d8+4."},
+ "ration_loaf": {"name": "Ration Loaf", "slot": "use", "kind": "heal", "dice": "1d8", "bonus": 2, "target": "allies", "anim": "throw", "fx": "heal", "price": 25, "desc": "Bao's own recipe. Heals everyone 1d8+2."},
+ "jolt": {"name": "Jolt Ampoule", "slot": "use", "kind": "revive", "dice": "2d6", "bonus": 4, "target": "fallen", "anim": "throw", "fx": "heal", "price": 40, "desc": "Gets a fallen ally up with 2d6+4 health."},
+ "coolant_can": {"name": "Coolant Can", "slot": "use", "kind": "attack", "dice": "2d6", "bonus": 0, "type": "arc", "shield": 1, "reach": "ranged", "target": "enemies", "anim": "throw", "fx": "arc", "price": 30, "desc": "Throw it, then something sparks. 2d6 arc to every enemy."}
+},
+"materials": {
+ "ferrite": {"name": "Ferrite", "color": "c08a6a", "desc": "Honest metal. Most of a ship is this."},
+ "emberglass": {"name": "Emberglass", "color": "ff8a4a", "desc": "Volcanic glass that never quite cools."},
+ "coldsalt": {"name": "Coldsalt", "color": "8fd8ff", "desc": "Crystals that remember winter."},
+ "resonite": {"name": "Resonite", "color": "d08bff", "desc": "Alien alloy. It hums in tune with the tides."}
+},
+"rarities": [{"name": "Standard Issue", "color": "b8c0cc"}, {"name": "Requisitioned", "color": "7fd08a"}, {"name": "Custom", "color": "6fb4ff"}, {"name": "Prototype", "color": "c58bff"}, {"name": "One of a Kind", "color": "ffc04a"}]}
