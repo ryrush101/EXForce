@@ -41,7 +41,7 @@ func _init(id: String) -> void:
 	env.adjustment_enabled = true
 	env.adjustment_saturation = 1.12
 	env.adjustment_contrast = 1.06
-	if RenderingServer.get_current_rendering_method() == "forward_plus":
+	if Settings.fancy():
 		env.volumetric_fog_enabled = true
 		env.volumetric_fog_density = 0.022
 		env.volumetric_fog_albedo = Color(set_def.fog).lightened(0.3)

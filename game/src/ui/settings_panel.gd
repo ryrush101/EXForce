@@ -11,6 +11,7 @@ func _init(in_game: bool) -> void:
 		_pick("Difficulty", ["Story", "Tactical"], ["story", "tactical"], Game.s.difficulty, func(v): Game.s.difficulty = v)
 		_pick("Dice rolls", ["Full", "Fast", "Instant"], ["full", "fast", "instant"], Game.s.dice, func(v): Game.s.dice = v)
 	if not OS.has_feature("web"):
+		_pick("3D effects", ["Full", "Light"], ["full", "light"], "full" if Settings.get_value("fancy", true) else "light", func(v): Settings.set_value("fancy", v == "full"))
 		var b := UI.button("Full screen (F11)", Settings.toggle_fullscreen)
 		add_child(b)
 

@@ -85,7 +85,7 @@ func _dress_stage() -> void:
 	env.tonemap_mode = Environment.TONE_MAPPER_FILMIC
 	env.glow_enabled = true
 	env.glow_intensity = 0.9
-	if RenderingServer.get_current_rendering_method() == "forward_plus":
+	if Settings.fancy():
 		env.volumetric_fog_enabled = true
 		env.volumetric_fog_density = 0.03
 		env.volumetric_fog_albedo = Color("c8b8d8")
